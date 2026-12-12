@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Столовка СССР, Бендеры — концепт сайта (демо)</title>
+  <meta name="description" content="Концепт сайта столовой «Столовка СССР» в Бендерах: советская кухня, ул. Советская, 29. Демо-версия.">
+  <!-- демо: не индексировать, убрать после согласования -->
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#FFFFFF">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath fill='%23C42A20' d='M32 4l8.2 19.4 21 1.8-16 13.8 4.8 20.6L32 48.6 14 59.6l4.8-20.6-16-13.8 21-1.8z'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="skip">Перейти к содержанию</a>
+
+  <!-- мягкие размытые пятна: подложка для «жидкого стекла» -->
+  <div class="bg" aria-hidden="true"><i></i><i></i><i></i></div>
+
+  <!-- ДЕМО: плашка, убрать после согласования с клиентом -->
+  <p class="demo-bar" role="note"><span data-i18n="demo.bar">Демо-концепт сайта. Меню, цены и отзывы — примеры. Это не официальный сайт заведения.</span></p>
+
+  <header class="header">
+    <div class="header__pill glass">
+      <a class="logo" href="#top">
+        <svg class="logo__star" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 4l8.2 19.4 21 1.8-16 13.8 4.8 20.6L32 48.6 14 59.6l4.8-20.6-16-13.8 21-1.8z"/></svg>
+        <span data-i18n="name">Столовка СССР</span>
+      </a>
+      <nav class="nav" aria-label="Разделы" data-i18n-aria="nav.label">
+        <a href="#menu" data-i18n="nav.menu">Меню</a>
+        <a href="#visitors" data-i18n="nav.visitors">Туристам</a>
+        <a href="#reviews" data-i18n="nav.reviews">Отзывы</a>
+        <a href="#visit" data-i18n="nav.visit">Как найти</a>
+      </nav>
+      <a class="header__phone" href="tel:+37355224542">+373 552 24542</a>
+      <div class="lang" role="group" aria-label="Язык / Language">
+        <button type="button" data-lang="ru" aria-pressed="true">RU</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ===== первый экран ===== -->
+    <section class="hero" id="top">
+      <div class="wrap hero__grid">
+        <div class="hero__text">
+          <h1 data-i18n="hero.title">Советская столовая в&nbsp;центре Бендер</h1>
+          <p class="lead" data-i18n="hero.lead">Борщ, котлеты, пюре и компот, как в столовых семидесятых. Берёте поднос, выбираете на раздаче и через пять минут обедаете.</p>
+          <div class="actions">
+            <a class="btn btn--ink" href="tel:+37355224542">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>
+              <span data-i18n="btn.call">Позвонить</span>
+            </a>
+            <a class="btn btn--glass glass" href="#visit" data-i18n="btn.route">Как добраться</a>
+          </div>
+          <dl class="hero__facts">
+            <div><dt data-i18n="f.addr">Адрес</dt><dd data-i18n="f.addrV">ул. Советская, 29, напротив здания телекома</dd></div>
+            <div><dt data-i18n="f.hours">Часы</dt><dd><span>8:00–18:00</span> <span class="status" data-status><i></i><span data-status-text>сейчас открыто</span></span></dd></div>
+          </dl>
+        </div>
+
+        <!-- иллюстрация: гранёный стакан в подстаканнике на кафельной «гальке» (SVG, не фото) -->
+        <figure class="hero__art">
+          <svg class="art" viewBox="0 0 520 540" aria-hidden="true">
+            <defs>
+              <pattern id="tile" width="40" height="40" patternUnits="userSpaceOnUse">
+                <rect width="40" height="40" fill="#DAEAE1"/>
+                <path d="M0 1H40M1 0V40" stroke="#F7FAF8" stroke-width="2.5"/>
+              </pattern>
+              <radialGradient id="sheen" cx=".35" cy=".25" r=".8">
+                <stop offset="0" stop-color="#FFFFFF" stop-opacity=".4"/>
+                <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+              </radialGradient>
+              <linearGradient id="tea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C98443"/><stop offset="1" stop-color="#8E4E22"/></linearGradient>
+              <linearGradient id="brass" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8C7238"/><stop offset=".35" stop-color="#D9BE7A"/><stop offset=".7" stop-color="#B0924E"/><stop offset="1" stop-color="#7C6430"/></linearGradient>
+              <linearGradient id="glassfill" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity=".92"/><stop offset=".5" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity=".85"/></linearGradient>
+              <clipPath id="inglass"><path d="M126 70h148l-12 318H138z"/></clipPath>
+            </defs>
+
+            <!-- «галька» с кафелем -->
+            <path class="art__pebble" d="M252 26c112-8 214 50 240 162 26 110-14 236-128 290-112 52-266 38-330-78C-10 290 36 46 252 26z" fill="url(#tile)"/>
+            <path d="M252 26c112-8 214 50 240 162 26 110-14 236-128 290-112 52-266 38-330-78C-10 290 36 46 252 26z" fill="url(#sheen)"/>
+
+            <g transform="translate(66 52)">
+              <!-- пар -->
+              <g class="steam" fill="none" stroke="#8FA89C" stroke-width="5" stroke-linecap="round">
+                <path d="M176 52c-12-16 12-24 0-42"/>
+                <path d="M212 48c-12-16 12-24 0-42"/>
+                <path d="M246 52c-12-16 12-24 0-42"/>
+              </g>
+
+              <ellipse cx="200" cy="428" rx="118" ry="12" fill="#1F2321" opacity=".1"/>
+
+              <!-- ложка -->
+              <path d="M232 300L282 18" stroke="#9AA3A0" stroke-width="7" stroke-linecap="round"/>
+              <circle cx="283" cy="16" r="7" fill="#9AA3A0"/>
+
+              <!-- стакан -->
+              <path d="M126 70h148l-12 318H138z" fill="url(#glassfill)"/>
+              <g clip-path="url(#inglass)">
+                <rect x="110" y="150" width="180" height="250" fill="url(#tea)"/>
+                <rect x="110" y="150" width="180" height="5" fill="#E2A766" opacity=".8"/>
+                <g transform="translate(176 190) rotate(-18)">
+                  <ellipse rx="30" ry="9" fill="#F3D35B"/>
+                  <ellipse rx="25" ry="6.5" fill="#FBE79A"/>
+                </g>
+              </g>
+              <g stroke="#1F2321" stroke-opacity=".18" stroke-width="2">
+                <path d="M145 104l7 284M164 104l4 284M183 104l2 284M200 104v284M217 104l-2 284M236 104l-4 284M255 104l-7 284"/>
+              </g>
+              <path d="M127 102h146" stroke="#1F2321" stroke-opacity=".25" stroke-width="2"/>
+              <path d="M126 70h148l-12 318H138z" fill="none" stroke="#1F2321" stroke-width="3" stroke-linejoin="round"/>
+              <path d="M140 80l10 290" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".7"/>
+
+              <!-- подстаканник -->
+              <path d="M120 262h160l-8 150H128z" fill="url(#brass)"/>
+              <path d="M120 262h160" stroke="#E8D49A" stroke-width="6"/>
+              <g fill="none" stroke="#6F5927" stroke-width="2.5" opacity=".8">
+                <path d="M136 300c8-20 24-20 32 0s24 20 32 0 24-20 32 0 24 20 32 0"/>
+                <path d="M136 340c8 20 24 20 32 0s24-20 32 0 24 20 32 0 24-20 32 0"/>
+              </g>
+              <g fill="#6F5927" opacity=".75">
+                <circle cx="152" cy="320" r="4"/><circle cx="184" cy="320" r="4"/><circle cx="216" cy="320" r="4"/><circle cx="248" cy="320" r="4"/>
+              </g>
+              <path d="M280 282c46-6 52 92 0 96" fill="none" stroke="url(#brass)" stroke-width="14" stroke-linecap="round"/>
+              <path d="M280 282c46-6 52 92 0 96" fill="none" stroke="#6F5927" stroke-width="2" opacity=".4"/>
+              <path d="M116 410h168l6 14H110z" fill="#7C6430"/>
+              <path d="M120 262h160l-8 150H128z" fill="none" stroke="#5C4A20" stroke-width="2" opacity=".6"/>
+            </g>
+          </svg>
+          <!-- стеклянные ценники; цены — пример -->
+          <p class="tag tag--a glass"><span data-i18n="tag.a">Чай в подстаканнике</span> <b data-i18n="tag.av">5 руб.</b></p>
+          <p class="tag tag--b glass"><span data-i18n="tag.b">Борщ со сметаной</span> <b data-i18n="tag.bv">20 руб.</b></p>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===== о столовой ===== -->
+    <section class="section about" id="about" aria-labelledby="about-h">
+      <div class="wrap about__grid">
+        <h2 id="about-h" data-i18n="about.title">Первое, второе и&nbsp;компот</h2>
+        <div class="about__body">
+          <p class="about__lead" data-i18n="about.p1">Каждое утро готовим супы, вторые блюда и выпечку. Без сетов и сложных названий: суп, котлета, гарнир и компот.</p>
+          <p data-i18n="about.p2">Заходят жители Бендер, водители и студенты, а летом — туристы по дороге к крепости.</p>
+          <dl class="facts">
+            <div><dt data-i18n="l1.t">Комплексный обед</dt><dd data-i18n="l1.v">65 руб.</dd></div>
+            <div><dt data-i18n="l2.t">Горячее на раздаче</dt><dd data-i18n="l2.v">с 8:00</dd></div>
+            <div><dt data-i18n="l3.t">Меню на английском</dt><dd data-i18n="l3.v">на этом сайте</dd></div>
+          </dl>
+          <p class="sample" data-i18n="about.sample">Текст и цифры в этом блоке — пример.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== меню: наборное табло ===== -->
+    <section class="section menu" id="menu" aria-labelledby="menu-h">
+      <div class="wrap">
+        <div class="menu__head">
+          <div>
+            <h2 id="menu-h" data-i18n="menu.title">Меню</h2>
+            <p data-i18n="menu.text">Супы и вторые блюда меняются каждый день. Что сегодня на раздаче, проще всего узнать по телефону.</p>
+            <p class="sample" data-i18n="menu.note">Позиции и цены — примеры для макета, в рублях ПМР.</p>
+          </div>
+          <div class="tabs glass" role="group" aria-label="Разделы меню" data-i18n-aria="menu.tabs" data-tabs></div>
+        </div>
+
+        <div class="board">
+          <div class="board__felt">
+            <div class="board__combo">
+              <div class="row">
+                <span data-i18n="combo">Комплексный обед</span>
+                <span class="dots" aria-hidden="true"></span>
+                <span class="board__price" data-price="65">65 руб.</span>
+              </div>
+              <p class="board__sub"><span data-i18n="combo.sub">суп, второе, гарнир, компот и хлеб</span><span class="usd" data-usd="65"></span></p>
+            </div>
+            <div class="board__grid" data-menu></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== туристам ===== -->
+    <section class="section" id="visitors" aria-labelledby="v-h">
+      <div class="wrap">
+        <div class="panel">
+          <div class="panel__text">
+            <h2 id="v-h" data-i18n="v.title">Если вы в&nbsp;Бендерах на&nbsp;один день</h2>
+            <p data-i18n="v.p">Столовка в центре города, недалеко от Бендерской крепости: удобно зайти после прогулки. Покажите блюдо в английском меню на телефоне — на раздаче поймут.</p>
+            <ul class="notes">
+              <li data-i18n="v.n1">Возьмите наличные: иностранные карты в Приднестровье обычно не работают.</li>
+              <li data-i18n="v.n2">Обед занимает 20–30 минут, бронировать не нужно.</li>
+            </ul>
+            <p class="sample" data-i18n="v.sample">Маршрут и советы — пример, уточним перед запуском.</p>
+          </div>
+          <ol class="route" aria-label="Маршрут дня" data-i18n-aria="route.label">
+            <li><time>8:30</time><div><b data-i18n="r1">Кишинёв</b><span data-i18n="r1h">маршрутка до Бендер, около часа</span></div></li>
+            <li><time>10:00</time><div><b data-i18n="r2">Бендерская крепость</b><span data-i18n="r2h">крепость и набережная Днестра</span></div></li>
+            <li class="is-us"><time>13:00</time><div><b data-i18n="r3">Обед в Столовке СССР</b><span data-i18n="r3h">ул. Советская, 29</span></div></li>
+            <li><time>15:00</time><div><b data-i18n="r4">Тирасполь</b><span data-i18n="r4h">троллейбус №19 из центра Бендер</span></div></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== отзывы (примеры) ===== -->
+    <section class="section" id="reviews" aria-labelledby="rev-h">
+      <div class="wrap">
+        <div class="reviews__head">
+          <h2 id="rev-h" data-i18n="rev.title">Отзывы</h2>
+          <p class="sample" data-i18n="rev.note">Отзывы придуманы для макета. На сайте будут настоящие — из Google и Instagram.</p>
+        </div>
+        <div class="quotes">
+          <figure class="quote quote--big">
+            <blockquote data-i18n="q1">«Как у бабушки в детстве: борщ, котлета, компот. Порции большие, всё горячее».</blockquote>
+            <figcaption data-i18n="q1a">Ирина, Тирасполь</figcaption>
+          </figure>
+          <figure class="quote">
+            <blockquote data-i18n="q2">«Самое атмосферное место за всю поездку по Приднестровью. Недорого и очень вкусно».</blockquote>
+            <figcaption data-i18n="q2a">Том, Великобритания</figcaption>
+          </figure>
+          <figure class="quote">
+            <blockquote data-i18n="q3">«Приехали ради крепости, а запомнили пельмени. Гид сказал, что обедает здесь сам».</blockquote>
+            <figcaption data-i18n="q3a">Марек, Польша</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== как найти ===== -->
+    <section class="section" id="visit" aria-labelledby="visit-h">
+      <div class="wrap visit">
+        <div class="visit__info">
+          <h2 id="visit-h" data-i18n="visit.title">Как нас найти</h2>
+          <dl class="facts">
+            <div><dt data-i18n="f.addr">Адрес</dt><dd data-i18n="visit.addr">Бендеры, ул. Советская, 29, напротив здания телекома</dd></div>
+            <div><dt data-i18n="f.hours">Часы</dt><dd>8:00–18:00</dd></div>
+            <div><dt data-i18n="f.phone">Телефон</dt><dd><a href="tel:+37355224542">+373 552 24542</a></dd></div>
+            <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/stolovkasssr/" target="_blank" rel="noopener">@stolovkasssr</a></dd></div>
+          </dl>
+          <div class="actions">
+            <a class="btn btn--ink" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=%D0%A1%D1%82%D0%BE%D0%BB%D0%BE%D0%B2%D0%BA%D0%B0%20%D0%A1%D0%A1%D0%A1%D0%A0%2C%20%D1%83%D0%BB.%20%D0%A1%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%B0%D1%8F%2029%2C%20%D0%91%D0%B5%D0%BD%D0%B4%D0%B5%D1%80%D1%8B" data-i18n="visit.gmaps">Открыть в Google Картах</a>
+            <a class="btn btn--line" target="_blank" rel="noopener" href="https://yandex.ru/maps/?text=%D0%A1%D1%82%D0%BE%D0%BB%D0%BE%D0%B2%D0%BA%D0%B0%20%D0%A1%D0%A1%D0%A1%D0%A0%2C%20%D1%83%D0%BB.%20%D0%A1%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%B0%D1%8F%2029%2C%20%D0%91%D0%B5%D0%BD%D0%B4%D0%B5%D1%80%D1%8B" data-i18n="visit.ymaps">Яндекс Карты</a>
+          </div>
+        </div>
+        <div class="map">
+          <iframe title="Карта: Столовка СССР, Бендеры, ул. Советская, 29" data-i18n-title="map.title"
+            src="https://maps.google.com/maps?q=%D0%A1%D1%82%D0%BE%D0%BB%D0%BE%D0%B2%D0%BA%D0%B0%20%D0%A1%D0%A1%D0%A1%D0%A0%2C%20%D1%83%D0%BB.%20%D0%A1%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%B0%D1%8F%2029%2C%20%D0%91%D0%B5%D0%BD%D0%B4%D0%B5%D1%80%D1%8B&amp;z=17&amp;output=embed"
+            loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          <p class="map__tag glass" aria-hidden="true"><i></i><span data-i18n="map.tag">ул. Советская, 29</span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== финал: телефон ===== -->
+    <section class="closing" aria-label="Телефон" data-i18n-aria="f.phone">
+      <div class="wrap">
+        <p data-i18n="closing.text">Хотите узнать, что сегодня на раздаче? Позвоните.</p>
+        <a class="closing__phone" href="tel:+37355224542">+373 552 24542</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__in">
+      <p><b data-i18n="name">Столовка СССР</b><br><span data-i18n="footer.addr">Бендеры, ул. Советская, 29. Открыто с 8:00 до 18:00.</span></p>
+      <!-- ДЕМО: убрать после согласования -->
+      <p class="footer__demo"><b data-i18n="footer.demoT">Концепт сайта — демо.</b> <span data-i18n="footer.demo">Неофициальный макет для презентации владельцу. Настоящие данные: адрес, телефон, часы работы и Instagram. Меню, цены, отзывы и тексты — примеры; фотографии заведения не использовались.</span></p>
+    </div>
+  </footer>
+
+  <!-- нижняя панель на телефоне -->
+  <nav class="dock glass" aria-label="Быстрые действия" data-i18n-aria="dock.label">
+    <a class="dock__call" href="tel:+37355224542">
+      <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>
+      <span data-i18n="btn.call">Позвонить</span>
+    </a>
+    <a href="#menu" data-i18n="nav.menu">Меню</a>
+    <a href="#visit" data-i18n="dock.route">Маршрут</a>
+  </nav>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

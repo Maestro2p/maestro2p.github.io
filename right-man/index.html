@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Right Man, барбершоп в Тирасполе — концепт сайта (демо)</title>
+  <meta name="description" content="Концепт сайта барбершопа Right Man в Тирасполе: стрижки, бороды, мужская косметика. ул. 25 Октября, 65, ТЦ «ВГ-1». Демо-версия.">
+  <!-- демо: не индексировать, убрать после согласования -->
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#0E0E0E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230E0E0E'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Arial Black,Arial' font-weight='900' font-size='15' fill='%23fff'%3ERM%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600&family=Oswald:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Перейти к содержанию</a>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></symbol>
+    <symbol id="i-wa" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-1.3-.6-2.2-1.2-3-2.6-.2-.4.2-.4.6-1.2.1-.1 0-.3 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3s-.8.8-.8 2 .8 2.3.9 2.5c.1.2 1.6 2.5 4 3.5 1.5.6 2.1.7 2.8.6.5-.1 1.5-.6 1.7-1.2s.2-1.1.2-1.2c-.1-.1-.3-.2-.5-.3z"/></symbol>
+    <symbol id="i-tg" viewBox="0 0 24 24"><path d="M21.4 3.6 2.9 10.7c-1.1.4-1.1 1.9 0 2.2l4.6 1.4 1.8 5.6c.2.7 1.1.9 1.6.4l2.6-2.5 4.7 3.5c.6.4 1.4.1 1.6-.6l3.3-15.6c.2-1-.7-1.8-1.7-1.5zM10 14.5l-.6 3.5-1.3-4.1 9.6-6.2z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></symbol>
+  </svg>
+
+  <!-- ДЕМО: плашка, убрать после согласования с клиентом -->
+  <p class="demo-bar" role="note">Демо-концепт сайта. Фото — со стока Unsplash, цены, мастера и акции — примеры. Это не официальный сайт барбершопа.</p>
+
+  <header class="header" id="top">
+    <div class="wrap header__inner">
+      <a class="logo" href="#top">Right Man <span>barbershop</span></a>
+      <nav class="nav" aria-label="Разделы">
+        <a href="#prices">Прайс</a>
+        <a href="#masters">Мастера</a>
+        <a href="#booking">Запись</a>
+        <a href="#visit">Как найти</a>
+      </nav>
+      <a class="header__phone" href="tel:+37377744629"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>0 (777) 44-629</a>
+    </div>
+  </header>
+
+  <!-- бегущая строка (приём CHOP X CHOP): акции — пример -->
+  <div class="ticker" aria-label="Коротко о барбершопе">
+    <div class="ticker__track">
+      <ul class="ticker__list">
+        <li>Подарочные сертификаты без открыток и бантиков</li>
+        <li>Открываемся в 8:00 — раньше всего ТЦ</li>
+        <li>Отец + сын — две стрижки подряд</li>
+        <li>Без выходных, до 20:00</li>
+        <li>Мужская косметика на стойке</li>
+      </ul>
+      <ul class="ticker__list" aria-hidden="true">
+        <li>Подарочные сертификаты без открыток и бантиков</li>
+        <li>Открываемся в 8:00 — раньше всего ТЦ</li>
+        <li>Отец + сын — две стрижки подряд</li>
+        <li>Без выходных, до 20:00</li>
+        <li>Мужская косметика на стойке</li>
+      </ul>
+    </div>
+  </div>
+
+  <main id="main">
+    <!-- ПЕРВЫЙ ЭКРАН: текст слева, фото мастера за работой справа (приём BORODACH / CRISP) -->
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="hero__text">
+        <h1 id="heroTitle">Мужские стрижки в ТЦ «ВГ-1». С 8 утра.</h1>
+        <p class="lead">Барбершоп Right Man на 25 Октября, 65. Шесть мастеров, без выходных.</p>
+        <div class="hero__actions">
+          <a class="btn btn--main btn--call" href="tel:+37377744629">
+            <svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>
+            <span><small>Позвонить и записаться</small>0 (777) 44-629</span>
+          </a>
+          <a class="btn btn--grey" href="#booking">Записаться через мессенджер</a>
+        </div>
+        <p class="hero__meta">
+          <span class="status" data-status><i></i><span data-status-text>Открыто до 20:00</span></span>
+          <span>ТЦ «ВГ-1», бутик 4</span>
+        </p>
+      </div>
+      <figure class="hero__photo">
+        <img src="img/hero.jpg" alt="Барбер в очках укладывает клиенту волосы лаком" width="1200" height="1800" fetchpriority="high">
+        <figcaption>Фото — пример (Unsplash)</figcaption>
+      </figure>
+    </section>
+
+    <!-- АФИШИ (приём BORODACH #LIVE, на телефоне — лента как сторис у Яндекс Афиши) -->
+    <section class="posters" aria-labelledby="postersTitle">
+      <div class="wrap">
+        <div class="posters__head">
+          <h2 id="postersTitle">Сейчас в Right Man</h2>
+          <p class="sample">Акции и фото — пример</p>
+        </div>
+        <div class="posters__progress" aria-hidden="true"><i class="is-on"></i><i></i><i></i><i></i></div>
+      </div>
+      <ul class="posters__list">
+        <li class="poster poster--wide">
+          <img src="img/poster-morning.jpg" alt="Мастер сушит клиенту волосы феном" loading="lazy">
+          <div class="poster__body">
+            <span class="poster__tag">Утро</span>
+            <h3>Стрижка до работы</h3>
+            <p>Открываемся в 8:00 — раньше всего ТЦ</p>
+          </div>
+        </li>
+        <li class="poster">
+          <img src="img/poster-master.jpg" alt="Барбер в кепке с машинкой в руках" loading="lazy">
+          <div class="poster__body">
+            <span class="poster__tag">Мастер недели</span>
+            <h3>Артём — фейды</h3>
+            <p>Свободные окна в будни</p>
+          </div>
+        </li>
+        <li class="poster">
+          <img src="img/poster-father-son.jpg" alt="Мальчик в накидке после стрижки" loading="lazy">
+          <div class="poster__body">
+            <span class="poster__tag">Вдвоём</span>
+            <h3>Отец + сын</h3>
+            <p>Две стрижки подряд</p>
+            <b class="poster__price">380 руб.</b>
+          </div>
+        </li>
+        <li class="poster">
+          <img src="img/poster-gift.jpg" alt="Машинки, ножницы, расчёска и средства для укладки на столе" loading="lazy">
+          <div class="poster__body">
+            <span class="poster__tag">Подарок</span>
+            <h3>Сертификат без бантиков</h3>
+            <p>Позвоните — подготовим к Новому году</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- О САЛОНЕ: заголовок-факт и фото (приём CRISP) -->
+    <section class="section about" aria-labelledby="aboutTitle">
+      <div class="wrap about__grid">
+        <div class="about__text">
+          <h2 id="aboutTitle" class="about__title">Шесть кресел. Один телефон.</h2>
+          <p>Right Man — мужской салон в центре Тирасполя, в ТЦ «ВГ-1» на 25 Октября. Стрижки, бороды и бритьё, на стойке — мужская косметика. Работаем каждый день с 8:00 до 20:00.</p>
+          <dl class="about__facts">
+            <div><dt>6</dt><dd>мастеров</dd></div>
+            <div><dt>12</dt><dd>часов в день</dd></div>
+            <div><dt>7</dt><dd>дней в неделю</dd></div>
+          </dl>
+        </div>
+        <figure class="about__photo">
+          <img src="img/interior.jpg" alt="Зал барбершопа: три кожаных кресла у зеркал, кирпичная стена, тёплые лампы" loading="lazy">
+          <figcaption>Фото — пример (Unsplash), не зал Right Man</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ПРАЙС: таблица уровней и вкладки-пилюли -->
+    <section class="section prices" id="prices" aria-labelledby="pricesTitle">
+      <div class="wrap">
+        <h2 class="prices__title" id="pricesTitle">Услуги</h2>
+        <div class="cats" role="group" aria-label="Показать услуги">
+          <button type="button" data-cat="all" aria-pressed="true">Все</button>
+          <button type="button" data-cat="cut" aria-pressed="false">Стрижки</button>
+          <button type="button" data-cat="beard" aria-pressed="false">Борода и бритьё</button>
+          <button type="button" data-cat="combo" aria-pressed="false">Комплексы</button>
+        </div>
+        <div class="menu">
+          <div class="menu__cols" aria-hidden="true"><span>Барбер</span><span>Топ-барбер</span></div>
+          <div class="menu__group" data-cat="cut">
+            <h3>Стрижки</h3>
+            <ul>
+              <li class="menu__row" data-service="cut" data-name="Мужская стрижка" data-m="250" data-top="320"><p>Мужская стрижка <small>мытьё, укладка</small></p><b><span class="visually-hidden">Барбер: </span>250<small> руб.</small></b><b><span class="visually-hidden">Топ-барбер: </span>320<small> руб.</small></b></li>
+              <li class="menu__row" data-service="fade" data-name="Фейд" data-m="280" data-top="350"><p>Фейд <small>плавный переход машинкой</small></p><b><span class="visually-hidden">Барбер: </span>280<small> руб.</small></b><b><span class="visually-hidden">Топ-барбер: </span>350<small> руб.</small></b></li>
+              <li class="menu__row" data-service="buzz" data-name="Стрижка машинкой" data-m="150" data-top="190"><p>Стрижка машинкой <small>одна-две насадки</small></p><b><span class="visually-hidden">Барбер: </span>150<small> руб.</small></b><b><span class="visually-hidden">Топ-барбер: </span>190<small> руб.</small></b></li>
+              <li class="menu__row" data-service="long" data-name="Удлинённая стрижка" data-m="300" data-top="380"><p>Удлинённая стрижка <small>ножницами</small></p><b><span class="visually-hidden">Барбер: </span>300<small> руб.</small></b><b><span class="visually-hidden">Топ-барбер: </span>380<small> руб.</small></b></li>
+              <li class="menu__row" data-service="kid" data-name="Детская стрижка" data-m="180" data-top="220"><p>Детская стрижка <small>до 12 лет</small></p><b><span class="visually-hidden">Барбер: </span>180<small> руб.</small></b><b><span class="visually-hidden">Топ-барбер: </span>220<small> руб.</small></b></li>
+            </ul>
+          </div>
+          <div class="menu__group" data-cat="beard">
+            <h3>Борода и бритьё</h3>
+            <ul>
+              <li class="menu__row" data-service="beard" data-name="Оформление бороды" data-m="180" data-top="230"><p>Оформление бороды <small>контур, форма</small></p><b><span class="visually-hidden">Барбер: </span>180<small> руб.</small></b><b><span class="visually-hidden">Топ-барбер: </span>230<small> руб.</small></b></li>
+              <li class="menu__row" data-service="shave" data-name="Королевское бритьё" data-m="220" data-top="280"><p>Королевское бритьё <small>горячее полотенце, опасная бритва</small></p><b><span class="visually-hidden">Барбер: </span>220<small> руб.</small></b><b><span class="visually-hidden">Топ-барбер: </span>280<small> руб.</small></b></li>
+              <li class="menu__row" data-service="head" data-name="Бритьё головы" data-m="200" data-top="250"><p>Бритьё головы</p><b><span class="visually-hidden">Барбер: </span>200<small> руб.</small></b><b><span class="visually-hidden">Топ-барбер: </span>250<small> руб.</small></b></li>
+              <li class="menu__row" data-service="grey" data-name="Камуфляж седины" data-m="200" data-top="250"><p>Камуфляж седины <small>волосы или борода</small></p><b><span class="visually-hidden">Барбер: </span>200<small> руб.</small></b><b><span class="visually-hidden">Топ-барбер: </span>250<small> руб.</small></b></li>
+            </ul>
+          </div>
+          <div class="menu__group" data-cat="combo">
+            <h3>Комплексы</h3>
+            <ul>
+              <li class="menu__row" data-service="cutbeard" data-name="Стрижка + борода" data-m="380" data-top="480"><p>Стрижка + борода</p><b><span class="visually-hidden">Барбер: </span>380<small> руб.</small></b><b><span class="visually-hidden">Топ-барбер: </span>480<small> руб.</small></b></li>
+              <li class="menu__row" data-service="fatherson" data-name="Отец + сын" data-m="380" data-top="480"><p>Отец + сын <small>две стрижки подряд</small></p><b><span class="visually-hidden">Барбер: </span>380<small> руб.</small></b><b><span class="visually-hidden">Топ-барбер: </span>480<small> руб.</small></b></li>
+              <li class="menu__row" data-service="all" data-name="Стрижка, борода и камуфляж" data-m="550" data-top="680"><p>Стрижка, борода и камуфляж</p><b><span class="visually-hidden">Барбер: </span>550<small> руб.</small></b><b><span class="visually-hidden">Топ-барбер: </span>680<small> руб.</small></b></li>
+            </ul>
+          </div>
+        </div>
+        <div class="prices__foot">
+          <p class="prices__note">Цены — пример, настоящие уточняются у барбершопа. В рублях ПМР, оплата на месте. Полный список услуг — по телефону <a href="tel:+37377744629">0 (777) 44-629</a>.</p>
+          <a class="btn btn--grey" href="#booking">Записаться</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- МАСТЕРА -->
+    <section class="section masters" id="masters" aria-labelledby="mastersTitle">
+      <div class="wrap">
+        <div class="section__head">
+          <h2 id="mastersTitle">Мастера</h2>
+          <p class="sample">Имена, описания и фото — пример (фото с Unsplash). Настоящих мастеров добавим после согласования.</p>
+        </div>
+        <div class="team">
+          <figure class="team__photo" id="mp" role="tabpanel" aria-labelledby="mt-artem">
+            <img src="img/m-artem.jpg" alt="" data-f="photo">
+          </figure>
+          <div class="team__side">
+            <div class="team__list" role="tablist" aria-label="Выбрать мастера">
+              <button type="button" role="tab" id="mt-artem" aria-controls="mp" aria-selected="true" data-master="artem"><img src="img/m-artem.jpg" alt=""><span>Артём<small>топ-барбер</small></span></button>
+              <button type="button" role="tab" id="mt-vlad" aria-controls="mp" aria-selected="false" tabindex="-1" data-master="vlad"><img src="img/m-vlad.jpg" alt=""><span>Влад<small>барбер</small></span></button>
+              <button type="button" role="tab" id="mt-maxim" aria-controls="mp" aria-selected="false" tabindex="-1" data-master="maxim"><img src="img/m-maxim.jpg" alt=""><span>Максим<small>барбер</small></span></button>
+              <button type="button" role="tab" id="mt-igor" aria-controls="mp" aria-selected="false" tabindex="-1" data-master="igor"><img src="img/m-igor.jpg" alt=""><span>Игорь<small>топ-барбер</small></span></button>
+              <button type="button" role="tab" id="mt-ruslan" aria-controls="mp" aria-selected="false" tabindex="-1" data-master="ruslan"><img src="img/m-ruslan.jpg" alt=""><span>Руслан<small>барбер</small></span></button>
+              <button type="button" role="tab" id="mt-oleg" aria-controls="mp" aria-selected="false" tabindex="-1" data-master="oleg"><img src="img/m-oleg.jpg" alt=""><span>Олег<small>барбер</small></span></button>
+            </div>
+            <div class="team__about" aria-live="polite">
+              <h3 data-f="name">Артём</h3>
+              <p data-f="text">Фейды и текстура. Восемь лет за креслом, подскажет длину под ваш тип волос.</p>
+              <p class="team__days" data-f="days">Работает: понедельник — пятница</p>
+              <div class="actions">
+                <button class="btn btn--main" type="button" data-book-master>Записаться к Артёму</button>
+                <a class="btn btn--grey" href="tel:+37377744629" data-call-master>Позвонить, спросить Артёма</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ЗАПИСКА МАСТЕРУ -->
+    <section class="section booking" id="booking" aria-labelledby="bookingTitle">
+      <div class="wrap booking__grid">
+        <div class="booking__intro">
+          <h2 id="bookingTitle">Записка мастеру</h2>
+          <p>Выберите услугу, мастера и время. Записка уйдёт администратору в WhatsApp или Telegram, он подтвердит время ответом.</p>
+          <p class="sample">Оплата на месте, онлайн-оплаты нет. Удобнее голосом — <a href="tel:+37377744629">0 (777) 44-629</a> или <a href="tel:+37353355052">0 (533) 5-50-52</a>.</p>
+        </div>
+
+        <form class="note" id="bookingForm" novalidate>
+          <div class="field">
+            <label for="f-service">Услуга</label>
+            <select id="f-service" name="service"></select>
+          </div>
+          <div class="field">
+            <label for="f-master">Мастер</label>
+            <select id="f-master" name="master">
+              <option value="any">Любой свободный</option>
+              <option value="artem">Артём, топ-барбер</option>
+              <option value="vlad">Влад, барбер</option>
+              <option value="maxim">Максим, барбер</option>
+              <option value="igor">Игорь, топ-барбер</option>
+              <option value="ruslan">Руслан, барбер</option>
+              <option value="oleg">Олег, барбер</option>
+            </select>
+          </div>
+          <fieldset class="field">
+            <legend>День</legend>
+            <div class="chips" id="f-days"></div>
+          </fieldset>
+          <fieldset class="field">
+            <legend>Время</legend>
+            <div class="chips chips--time" id="f-times"></div>
+            <p class="hint">Это желаемое время. Если оно занято, администратор предложит ближайшее.</p>
+          </fieldset>
+          <div class="field">
+            <label for="f-name">Ваше имя <span class="hint">(необязательно)</span></label>
+            <input id="f-name" name="name" type="text" autocomplete="given-name" maxlength="40">
+          </div>
+
+          <p class="note__sum" aria-live="polite"><span data-sum>—</span></p>
+
+          <div class="note__send">
+            <a class="btn btn--main" id="sendWa" href="https://wa.me/37377744629" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg>Отправить в WhatsApp</a>
+            <a class="btn btn--grey" id="sendTg" href="https://t.me/+37377744629" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-tg"/></svg>Telegram</a>
+            <a class="btn btn--grey" href="tel:+37377744629"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>Позвонить</a>
+          </div>
+          <p class="hint" id="sendNote" role="status">Для Telegram текст записки скопируется — останется вставить его в чат.</p>
+        </form>
+      </div>
+    </section>
+
+
+    <!-- ПОКА ЖДЁТЕ (приём BORODACH / Blind Barber: удобства вместо «почему мы») -->
+    <section class="wait" aria-labelledby="waitTitle">
+      <div class="wrap wait__grid">
+        <figure class="wait__photo">
+          <img src="img/wait-chairs.jpg" alt="Ряд хромированных кресел в барбершопе" loading="lazy">
+          <figcaption>Фото — пример (Unsplash)</figcaption>
+        </figure>
+        <div>
+          <h2 id="waitTitle">Пока ждёте</h2>
+          <ul class="wait__list">
+            <li>Мужская косметика на стойке: мастер подскажет, что подойдёт волосам и бороде</li>
+            <li>Кофе или чай, пока мастер заканчивает с предыдущим клиентом</li>
+            <li>Wi-Fi и зарядка для телефона</li>
+            <li>Детское сиденье для сыновей</li>
+          </ul>
+          <p class="wait__note">Список — пример, уточняется у барбершопа. Кроме косметики: она есть точно.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- КАК НАЙТИ -->
+    <section class="section visit" id="visit" aria-labelledby="visitTitle">
+      <div class="wrap visit__grid">
+        <div class="visit__info">
+          <h2 id="visitTitle">Как найти в ТЦ «ВГ-1»</h2>
+          <dl class="facts">
+            <div><dt>Адрес</dt><dd>Тирасполь, ул. 25 Октября (Покровская), 65<br>ТЦ «ВГ-1», бутик 4</dd></div>
+            <div><dt>Часы</dt><dd>каждый день 8:00–20:00<br><span class="status status--ink" data-status><i></i><span data-status-text>Открыто до 20:00</span></span></dd></div>
+            <div><dt>Телефоны</dt><dd><a href="tel:+37377744629">0 (777) 44-629</a><br><a href="tel:+37353355052">0 (533) 5-50-52</a></dd></div>
+            <div><dt>Соцсети</dt><dd><a href="https://www.instagram.com/right_man.barbershop/" target="_blank" rel="noopener">Instagram @right_man.barbershop</a><br><a href="https://www.facebook.com/rightman.tiraspol/" target="_blank" rel="noopener">Facebook rightman.tiraspol</a></dd></div>
+          </dl>
+          <div class="actions">
+            <a class="btn btn--main" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=%D0%A2%D0%B8%D1%80%D0%B0%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%2C%20%D1%83%D0%BB.%2025%20%D0%9E%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F%2065"><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg>Маршрут в Google</a>
+            <a class="btn btn--grey" target="_blank" rel="noopener" href="https://yandex.ru/maps/?text=%D0%A2%D0%B8%D1%80%D0%B0%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%2C%20%D1%83%D0%BB.%2025%20%D0%9E%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F%2065">Яндекс Карты</a>
+          </div>
+        </div>
+
+        <div class="visit__maps">
+          <figure class="plan">
+            <svg viewBox="0 0 520 380" role="img" aria-labelledby="planTitle">
+              <title id="planTitle">Схема: с улицы 25 Октября через вход в ТЦ, по коридору направо к бутику 4 — Right Man</title>
+              <rect x="0" y="334" width="520" height="46" fill="#1E1E1E"/>
+              <text x="20" y="363" class="plan__street">ул. 25 Октября (Покровская)</text>
+              <rect x="30" y="24" width="460" height="286" rx="4" fill="#121212" stroke="#E6E6E6" stroke-width="3"/>
+              <rect x="33" y="148" width="454" height="56" fill="#1C1C1C"/>
+              <g fill="#181818" stroke="#3A3A3A" stroke-width="2">
+                <rect x="48" y="40" width="136" height="100" rx="3"/><rect x="192" y="40" width="136" height="100" rx="3"/><rect x="336" y="40" width="136" height="100" rx="3"/>
+                <rect x="48" y="212" width="150" height="84" rx="3"/>
+              </g>
+              <g class="plan__num"><text x="116" y="96">1</text><text x="260" y="96">2</text><text x="404" y="96">3</text><text x="123" y="260">5</text></g>
+              <rect x="318" y="212" width="154" height="84" rx="3" fill="#E6E6E6"/>
+              <text x="336" y="250" class="plan__rm">Right Man</text>
+              <text x="336" y="274" class="plan__rm-sub">бутик 4</text>
+              <circle cx="408" cy="269" r="6" fill="#38A3A5"/>
+              <!-- вход -->
+              <rect x="220" y="304" width="80" height="12" fill="#121212"/>
+              <text x="128" y="328" class="plan__label">вход в ТЦ</text>
+              <!-- путь -->
+              <path d="M260 352V176h120v28" fill="none" stroke="#E6E6E6" stroke-width="4" stroke-dasharray="2 10" stroke-linecap="round"/>
+              <path d="M370 196l10 14 10-14" fill="none" stroke="#E6E6E6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="260" cy="356" r="8" fill="#E6E6E6"/>
+            </svg>
+            <figcaption class="sample">Схема — пример: этаж, вход и соседние бутики уточняются у барбершопа.</figcaption>
+          </figure>
+          <div class="map">
+            <iframe title="Карта: Тирасполь, ул. 25 Октября, 65"
+              src="https://maps.google.com/maps?q=%D0%A2%D0%B8%D1%80%D0%B0%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%2C%20%D1%83%D0%BB.%2025%20%D0%9E%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F%2065&amp;z=17&amp;output=embed"
+              loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ФИНАЛ: «Нужна стрижка?» на фото (приём Schorem) -->
+    <section class="cta" aria-labelledby="ctaTitle">
+      <img src="img/cta.jpg" alt="" loading="lazy">
+      <div class="wrap cta__inner">
+        <h2 id="ctaTitle">Нужна стрижка?</h2>
+        <p>Позвоните — подберём мастера и время.</p>
+        <div class="actions">
+          <a class="btn btn--main btn--call" href="tel:+37377744629"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg><span><small>Позвонить</small>0 (777) 44-629</span></a>
+          <a class="btn btn--grey" href="#booking">Записаться через мессенджер</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__grid">
+      <div>
+        <p class="footer__logo">Right Man</p>
+        <p>Барбершоп. Тирасполь, ул. 25 Октября, 65, ТЦ «ВГ-1», бутик 4. Каждый день 8:00–20:00.</p>
+      </div>
+      <div class="footer__contacts">
+        <a class="footer__phone" href="tel:+37377744629">0 (777) 44-629</a>
+        <a href="tel:+37353355052">0 (533) 5-50-52</a>
+        <a href="https://www.instagram.com/right_man.barbershop/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.facebook.com/rightman.tiraspol/" target="_blank" rel="noopener">Facebook</a>
+      </div>
+      <p class="footer__demo">Концепт сайта — демо. Цены, мастера, акции и тексты — примеры. Адрес, телефоны и часы — из открытого справочника pmr.md.</p>
+    </div>
+  </footer>
+
+
+  <!-- круглый стикер «Позвонить» (приём BORODACH) -->
+  <a class="sticker" href="tel:+37377744629" aria-label="Позвонить: 0 (777) 44-629">
+    <svg viewBox="0 0 120 120" aria-hidden="true">
+      <defs><path id="ring" d="M60 60m-44 0a44 44 0 1 1 88 0a44 44 0 1 1-88 0"/></defs>
+      <circle cx="60" cy="60" r="58" fill="#E6E6E6"/>
+      <text><textPath href="#ring" textLength="272">позвонить и записаться · 8:00–20:00 ·</textPath></text>
+      <circle cx="60" cy="60" r="26" fill="#0E0E0E"/>
+      <use href="#i-phone" x="47" y="47" width="26" height="26" fill="#fff"/>
+    </svg>
+  </a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

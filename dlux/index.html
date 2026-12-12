@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>D’LUX, салон красоты в Тирасполе — концепт сайта (демо)</title>
+  <meta name="description" content="Концепт сайта салона красоты D’LUX в Тирасполе: парикмахерские услуги, окрашивание, маникюр, педикюр, подолог, косметолог. Демо-версия.">
+  <!-- демо: не индексировать, убрать после согласования -->
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#B884F2">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23B884F2'/%3E%3Ctext x='32' y='49' font-family='Impact,Arial Black,sans-serif' font-size='44' text-anchor='middle' fill='%230E0E0E'%3ED%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;1,800;1,900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Перейти к содержанию</a>
+
+  <!-- жидкий сиреневый фон: неподвижен, секции едут поверх -->
+  <div class="liquid" aria-hidden="true">
+    <svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" focusable="false">
+      <defs>
+        <linearGradient id="lq-g" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#CBA6F7"/><stop offset=".5" stop-color="#A86EEE"/><stop offset="1" stop-color="#BC8EF4"/>
+        </linearGradient>
+        <filter id="lq-b" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="38"/></filter>
+        <filter id="lq-s" x="-10%" y="-30%" width="120%" height="160%"><feGaussianBlur stdDeviation="9"/></filter>
+      </defs>
+      <rect width="1440" height="900" fill="url(#lq-g)"/>
+      <g class="liquid__flow" fill="none" stroke-linecap="round">
+        <g filter="url(#lq-b)">
+          <path d="M-120 230C300 80 520 390 900 260S1400 120 1600 300" stroke="#F4E8FF" stroke-width="160" opacity=".72"/>
+          <path d="M-120 540C260 430 560 720 980 570S1380 430 1600 610" stroke="#8644E0" stroke-width="180" opacity=".55"/>
+          <path d="M-120 790C360 660 700 920 1100 790S1500 710 1600 830" stroke="#EEDDFF" stroke-width="130" opacity=".62"/>
+          <path d="M220-60C420 200 300 520 640 940" stroke="#9858E8" stroke-width="150" opacity=".32"/>
+        </g>
+        <g filter="url(#lq-s)">
+          <path d="M-60 310C320 175 540 450 920 335S1380 215 1560 365" stroke="#fff" stroke-width="22" opacity=".78"/>
+          <path d="M-60 625C300 530 600 770 1000 650S1400 530 1560 700" stroke="#fff" stroke-width="14" opacity=".55"/>
+          <path d="M-60 140C260 60 600 225 900 150S1300 60 1560 165" stroke="#fff" stroke-width="10" opacity=".5"/>
+        </g>
+      </g>
+    </svg>
+  </div>
+
+  <!-- ДЕМО: плашка, убрать после согласования с клиентом -->
+  <p class="demo-bar" role="note">Демо-концепт. Прежний сайт салона <span class="nowrap">dlux-pmr.com</span> сейчас не открывается — так мог бы выглядеть новый. Акции, цены, мастера и тексты — примеры.</p>
+
+  <header class="header" data-header>
+    <div class="wrap header__top">
+      <span class="status" data-status><i></i><span data-status-text>сейчас открыто</span></span>
+      <a class="logo" href="#top" aria-label="D’LUX, салон красоты — в начало">D’LUX</a>
+      <div class="header__act">
+        <a class="header__phone" href="tel:+37377729092">0 (777) 29-092</a>
+        <a class="icon-btn icon-btn--phone" href="tel:+37377729092" aria-label="Позвонить: 0 (777) 29-092">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5 9 3l1.6 4.3-2 1.4a12 12 0 0 0 6.7 6.7l1.4-2L21 15l-.5 2.4A2.5 2.5 0 0 1 18 19.5 15.5 15.5 0 0 1 4.5 6a2.5 2.5 0 0 1 2.1-2.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+        </a>
+        <a class="icon-btn" href="#visit" aria-label="Как нас найти">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.4-7-11.5a7 7 0 0 1 14 0C19 14.6 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+        </a>
+        <a class="btn btn--sm header__book" href="#booking">Записаться</a>
+      </div>
+    </div>
+    <nav class="nav" aria-label="Разделы">
+      <a href="#promos">Акции</a>
+      <a href="#color">Окрашивание</a>
+      <a href="#shades">Оттенки</a>
+      <a href="#prices">Цены</a>
+      <a href="#team">Мастера</a>
+      <a href="#gift">Сертификат</a>
+      <a href="#visit">Как найти</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ===== первый экран ===== -->
+    <section class="hero" id="top" data-theme="lilac" aria-labelledby="hero-h">
+      <div class="wrap hero__grid">
+        <div class="hero__art">
+          <svg class="lock" viewBox="0 0 560 500" role="img" aria-label="Иллюстрация: блестящий медно-вишнёвый хвост и три факта о салоне — без выходных, подолог в салоне, волосы, ногти и кожа">
+            <defs>
+              <path id="lock-line" d="M262 44C372 124 372 214 280 274S170 404 300 474"/>
+            <filter id="lock-line-soft" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="1.6"/></filter></defs>
+            <g fill="none" stroke-linecap="round"><g filter="url(#lock-line-soft)"><use href="#lock-line" transform="translate(-40 -0)" stroke="#3E0C22" stroke-width="24"/><use href="#lock-line" transform="translate(-32 -0)" stroke="#56132A" stroke-width="24"/><use href="#lock-line" transform="translate(-24 -0)" stroke="#6E1A31" stroke-width="24"/><use href="#lock-line" transform="translate(-16 -0)" stroke="#852633" stroke-width="24"/><use href="#lock-line" transform="translate(-8 -0)" stroke="#9C362F" stroke-width="24"/><use href="#lock-line" transform="translate(0 0)" stroke="#B2462B" stroke-width="24"/><use href="#lock-line" transform="translate(8 0)" stroke="#C15430" stroke-width="24"/><use href="#lock-line" transform="translate(16 0)" stroke="#D06335" stroke-width="24"/><use href="#lock-line" transform="translate(24 0)" stroke="#DC7440" stroke-width="24"/><use href="#lock-line" transform="translate(32 0)" stroke="#E58751" stroke-width="24"/><use href="#lock-line" transform="translate(40 0)" stroke="#EE9A62" stroke-width="24"/></g><use href="#lock-line" transform="translate(-28 0)" stroke="#fff" stroke-width="3" opacity="0.22"/><use href="#lock-line" transform="translate(-6 0)" stroke="#FFD9B8" stroke-width="4" opacity="0.5"/><use href="#lock-line" transform="translate(8 0)" stroke="#fff" stroke-width="2.5" opacity="0.55"/><use href="#lock-line" transform="translate(30 0)" stroke="#FFE7CF" stroke-width="2.5" opacity="0.65"/></g>
+            <rect x="222" y="28" width="84" height="28" rx="14" fill="#0E0E0E" transform="rotate(12 264 42)"/>
+
+            <g class="bubble" transform="translate(24 70)">
+              <path d="M140 70 178 116 176 70z" fill="#fff" stroke="#0E0E0E" stroke-width="2.5" stroke-linejoin="round"/>
+              <rect x="7" y="7" width="206" height="86" rx="24" fill="#C6F25A"/>
+              <rect width="206" height="86" rx="24" fill="#fff" stroke="#0E0E0E" stroke-width="2.5"/>
+              <path d="M141 84h34" stroke="#fff" stroke-width="4"/>
+              <text x="103" y="38" text-anchor="middle">БЕЗ</text>
+              <text x="103" y="66" text-anchor="middle">ВЫХОДНЫХ</text>
+            </g>
+            <g class="bubble" transform="translate(370 206)">
+              <path d="M24 30-22 6 24 60z" fill="#fff" stroke="#0E0E0E" stroke-width="2.5" stroke-linejoin="round"/>
+              <rect x="7" y="7" width="172" height="86" rx="24" fill="#C6F25A"/>
+              <rect width="172" height="86" rx="24" fill="#fff" stroke="#0E0E0E" stroke-width="2.5"/>
+              <path d="M1.5 32v26" stroke="#fff" stroke-width="4"/>
+              <text x="86" y="38" text-anchor="middle">ПОДОЛОГ</text>
+              <text x="86" y="66" text-anchor="middle">В САЛОНЕ</text>
+            </g>
+            <g class="bubble" transform="translate(36 340)">
+              <path d="M150 16 206-24 186 16z" fill="#fff" stroke="#0E0E0E" stroke-width="2.5" stroke-linejoin="round"/>
+              <rect x="7" y="7" width="222" height="86" rx="24" fill="#C6F25A"/>
+              <rect width="222" height="86" rx="24" fill="#fff" stroke="#0E0E0E" stroke-width="2.5"/>
+              <path d="M151 1.5h34" stroke="#fff" stroke-width="4"/>
+              <text x="111" y="38" text-anchor="middle">ВОЛОСЫ,</text>
+              <text x="111" y="66" text-anchor="middle">НОГТИ, КОЖА</text>
+            </g>
+          </svg>
+        </div>
+        <div class="hero__text">
+          <p class="eyebrow">Салон красоты в Тирасполе:<br>стрижки, окрашивание, маникюр,<br>подолог и косметолог</p>
+          <h1 id="hero-h">Новый цвет за&nbsp;один визит</h1>
+          <div class="actions">
+            <a class="btn" href="#booking">Записаться</a>
+            <a class="btn btn--white" href="tel:+37377729092">Позвонить</a>
+          </div>
+          <p class="hero__where">ул. К. Либкнехта, 395/1 · ежедневно 9:00–20:00</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== акции месяца: карточки-«упаковки» ===== -->
+    <section class="promos" id="promos" data-theme="lilac" aria-labelledby="promos-h">
+      <div class="wrap">
+        <h2 class="title-i" id="promos-h">Акции месяца</h2>
+        <ul class="rail" data-rail>
+          <li class="item">
+            <svg class="item__art" viewBox="0 0 220 220" aria-hidden="true">
+              <g transform="rotate(-18 110 110)" stroke="#0E0E0E" stroke-width="3" stroke-linejoin="round">
+                <rect x="64" y="26" width="92" height="14" fill="#fff"/>
+                <path d="M68 40h84l-8 132H76z" fill="#fff"/>
+                <rect x="86" y="172" width="48" height="32" fill="#0E0E0E"/>
+                <rect x="80" y="58" width="60" height="18" fill="#0E0E0E"/>
+                <rect x="80" y="122" width="58" height="26" fill="#C2552B"/>
+              </g>
+              <g transform="rotate(-18 110 110)">
+                <text x="110" y="72" text-anchor="middle" class="art-logo" fill="#fff">D’LUX</text>
+                <text x="110" y="110" text-anchor="middle" class="art-word">МЕДЬ</text>
+              </g>
+            </svg>
+            <span class="badge badge--peach">Хит</span>
+            <h3>Медь этой зимы</h3>
+            <p>Мягкий переход от каштана к меди, без резкой границы у корней</p>
+            <p class="item__price">от 450 руб.</p>
+            <a class="btn btn--sm" href="#booking" data-book="hair" data-book-service="Окрашивание в один тон">Записаться</a>
+          </li>
+          <li class="item">
+            <svg class="item__art" viewBox="0 0 220 220" aria-hidden="true">
+              <g transform="rotate(-6 110 110)" stroke="#0E0E0E" stroke-width="3" stroke-linejoin="round">
+                <rect x="28" y="60" width="164" height="108" fill="#fff"/>
+                <path d="M28 168l64-56m100 56-64-56" fill="none" stroke-width="2"/>
+                <path d="M28 60l82 62 82-62" fill="#fff"/>
+                <path d="M150 52c18-14 40-8 46 8" fill="none" stroke="#B884F2" stroke-width="10" stroke-linecap="round"/>
+                <circle cx="156" cy="140" r="20" fill="#C6F25A"/>
+              </g>
+              <g transform="rotate(-6 110 110)">
+                <text x="44" y="158" class="art-logo">D’LUX</text>
+                <text x="156" y="146" text-anchor="middle" class="art-tiny">ПОДАРОК</text>
+              </g>
+            </svg>
+            <span class="badge badge--lime">Подарок</span>
+            <h3>Сертификат в конверте</h3>
+            <p>На любую услугу салона, номинал 300, 500 или 1000 руб.</p>
+            <p class="item__price">от 300 руб.</p>
+            <a class="btn btn--sm" href="#gift">Подробнее</a>
+          </li>
+          <li class="item">
+            <svg class="item__art" viewBox="0 0 220 220" aria-hidden="true">
+              <g transform="rotate(8 110 110)" stroke="#0E0E0E" stroke-width="3" stroke-linejoin="round">
+                <path d="M78 30h60v96c0 10 5 17 15 23l24 14c15 9 10 33-8 33H86c-15 0-24-11-24-26V30z" fill="#fff"/>
+                <rect x="78" y="30" width="60" height="24" fill="#0E0E0E"/>
+                <path d="M78 70h60M78 82h60" fill="none" stroke-width="2"/>
+              </g>
+              <g stroke="#0E0E0E" stroke-width="3">
+                <circle cx="168" cy="62" r="24" fill="#C6F25A"/>
+                <path d="M168 50v24M156 62h24" stroke-width="5"/>
+              </g>
+            </svg>
+            <span class="badge badge--lime">Новое</span>
+            <h3>Теперь принимает подолог</h3>
+            <p>Консультация, вросший ноготь, мозоли, трещины, уход за стопой</p>
+            <p class="item__price">от 150 руб.</p>
+            <a class="btn btn--sm" href="#booking" data-book="podo">Записаться</a>
+          </li>
+          <li class="item">
+            <svg class="item__art" viewBox="0 0 220 220" aria-hidden="true">
+              <g transform="rotate(10 110 110)" stroke="#0E0E0E" stroke-width="3" stroke-linejoin="round">
+                <rect x="88" y="18" width="44" height="66" fill="#0E0E0E"/>
+                <rect x="96" y="82" width="28" height="14" fill="#fff"/>
+                <rect x="62" y="94" width="96" height="108" rx="12" fill="#fff"/>
+                <rect x="70" y="170" width="80" height="22" rx="4" fill="#B884F2"/>
+              </g>
+              <g transform="rotate(10 110 110)">
+                <text x="110" y="122" text-anchor="middle" class="art-logo">D’LUX</text>
+                <text x="110" y="156" text-anchor="middle" class="art-word">−10%</text>
+              </g>
+            </svg>
+            <span class="badge badge--peach">Акция</span>
+            <h3>Руки и ноги за один визит</h3>
+            <p>Маникюр и педикюр вместе — минус 10&nbsp;% на оба, до 31 декабря</p>
+            <p class="item__price">от 270 руб. <s>300</s></p>
+            <a class="btn btn--sm" href="#booking" data-book="nails" data-book-service="Маникюр">Записаться</a>
+          </li>
+        </ul>
+        <div class="rail-bar" data-rail-bar aria-hidden="true"><i></i></div>
+        <p class="sample sample--center">Акции, цены и условия — примеры для макета.</p>
+        <p class="center"><a class="btn btn--white" href="#prices">Все цены</a></p>
+      </div>
+    </section>
+
+    <!-- ===== до / после ===== -->
+    <section class="ba-sec" id="color" data-theme="lilac" aria-labelledby="color-h">
+      <div class="wrap ba-sec__grid">
+        <div class="ba-sec__text">
+          <h2 class="title-caps" id="color-h">Цвет, который держится</h2>
+          <p><b>Окрашивание — главное направление салона.</b> Один тон, мелирование, балаяж, тонирование и выход из чёрного.</p>
+          <p>Мастер сначала смотрит, каким был цвет и чем красили раньше, и только потом подбирает краску и уход, чтобы <b>длина осталась целой</b>.</p>
+          <a class="btn" href="#booking" data-book="hair" data-book-service="Окрашивание в один тон">Записаться на окрашивание</a>
+        </div>
+        <figure class="ba" style="--pos: 50%">
+          <div class="ba__frame">
+            <svg class="ba__img" viewBox="0 0 400 480" aria-hidden="true">
+              <rect width="400" height="480" fill="#D3DADE"/>
+              <path d="M40 480c12-80 70-108 160-108s148 28 160 108z" fill="#0E0E0E"/>
+              <rect x="170" y="300" width="60" height="90" fill="#DDAE93"/>
+              <path d="M200 70c-80 0-122 60-120 140 2 60 16 108 40 134 16-14 30 8 50-4 16 16 44 16 60 0 20 12 34-10 50 4 24-26 38-74 40-134 2-80-40-140-120-140z" fill="#857A6F"/>
+              <g fill="none" stroke-linecap="round">
+                <path d="M150 96c-30 80-22 160-10 238M200 84c-6 90-4 170 4 258M250 96c28 80 22 160 10 238" stroke="#6B6157" stroke-width="5"/>
+                <path d="M175 90c-18 90-14 170-4 246M226 90c16 90 12 170 2 246" stroke="#A0968A" stroke-width="3"/>
+              </g>
+            </svg>
+            <div class="ba__after">
+              <svg class="ba__img" viewBox="0 0 400 480" aria-hidden="true">
+                <defs>
+                  <linearGradient id="ba-cu" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0" stop-color="#8E3518"/><stop offset=".55" stop-color="#C2552B"/><stop offset="1" stop-color="#E5864C"/>
+                  </linearGradient>
+                </defs>
+                <rect width="400" height="480" fill="#D3DADE"/>
+                <path d="M40 480c12-80 70-108 160-108s148 28 160 108z" fill="#0E0E0E"/>
+                <rect x="170" y="300" width="60" height="90" fill="#DDAE93"/>
+                <path d="M200 70c-80 0-122 60-120 140 2 60 16 108 40 134 16-14 30 8 50-4 16 16 44 16 60 0 20 12 34-10 50 4 24-26 38-74 40-134 2-80-40-140-120-140z" fill="url(#ba-cu)"/>
+                <g fill="none" stroke-linecap="round">
+                  <path d="M150 96c-30 80-22 160-10 238M200 84c-6 90-4 170 4 258M250 96c28 80 22 160 10 238" stroke="#8A3216" stroke-width="5"/>
+                  <path d="M175 90c-18 90-14 170-4 246M226 90c16 90 12 170 2 246" stroke="#F4A46A" stroke-width="4"/>
+                  <path d="M128 140c-8 50-4 100 6 150M272 140c8 50 4 100-6 150" stroke="#fff" stroke-width="3" opacity=".45"/>
+                </g>
+              </svg>
+            </div>
+            <span class="ba__label ba__label--l" aria-hidden="true">До</span>
+            <span class="ba__label ba__label--r" aria-hidden="true">После</span>
+            <span class="ba__line" aria-hidden="true"><i></i></span>
+            <label class="visually-hidden" for="ba-range">Сравнить до и после: сдвиньте границу</label>
+            <input class="ba__range" id="ba-range" type="range" min="0" max="100" value="50" data-ba>
+          </div>
+          <figcaption class="sample">Иллюстрация-пример. На сайте будут настоящие фото с разрешения клиенток.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===== стикеры: настоящие факты о салоне ===== -->
+    <section class="stickers" data-theme="dark" aria-labelledby="stickers-h">
+      <h2 class="visually-hidden" id="stickers-h">Коротко о салоне</h2>
+      <ul class="wrap stickers__row">
+        <li class="st st--ring">
+          <svg viewBox="0 0 240 240" role="img" aria-label="Без выходных, с 9:00 до 20:00">
+            <defs><path id="ring-path" d="M120 120m-86 0a86 86 0 1 1 172 0a86 86 0 1 1-172 0"/></defs>
+            <circle cx="120" cy="120" r="114" fill="#C6F25A"/>
+            <circle cx="120" cy="120" r="66" fill="#0E0E0E"/>
+            <text class="st-ring-text"><textPath href="#ring-path" textLength="534" lengthAdjust="spacing">БЕЗ ВЫХОДНЫХ • 9:00–20:00 • БЕЗ ВЫХОДНЫХ • 9:00–20:00 •</textPath></text>
+            <circle cx="120" cy="120" r="34" fill="none" stroke="#C6F25A" stroke-width="7"/>
+            <path d="M120 98v24l14 10" fill="none" stroke="#C6F25A" stroke-width="7" stroke-linecap="round"/>
+          </svg>
+        </li>
+        <li class="st st--card"><span>Волосы, ногти и&nbsp;кожа</span></li>
+        <li class="st st--oval"><span>Подолог<br><em>в салоне</em></span></li>
+        <li class="st st--lime"><span>Либкнехта 395/1</span></li>
+      </ul>
+      <p class="stickers__ig"><a href="https://www.instagram.com/d.luxsalon/" target="_blank" rel="noopener">Наши работы в Instagram @d.luxsalon</a></p>
+    </section>
+
+    <!-- ===== оттенки ===== -->
+    <section class="light" id="shades" data-theme="light" aria-labelledby="shades-h">
+      <div class="wrap split">
+        <svg class="split__art" viewBox="0 0 520 520" role="img" aria-label="Иллюстрация: длинная прядь сливового цвета с бликами">
+          <defs>
+            <path id="plum-line" d="M70 30C250 70 310 190 230 280S170 450 470 500"/>
+          <filter id="plum-line-soft" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="1.8"/></filter></defs>
+          <rect width="520" height="520" fill="#E9E3EE"/>
+          <g fill="none" stroke-linecap="round"><g filter="url(#plum-line-soft)"><use href="#plum-line" transform="translate(-45 -14)" stroke="#24071C" stroke-width="30"/><use href="#plum-line" transform="translate(-36 -11)" stroke="#330B28" stroke-width="30"/><use href="#plum-line" transform="translate(-27 -8)" stroke="#421033" stroke-width="30"/><use href="#plum-line" transform="translate(-18 -5)" stroke="#54153F" stroke-width="30"/><use href="#plum-line" transform="translate(-9 -3)" stroke="#671C4B" stroke-width="30"/><use href="#plum-line" transform="translate(0 0)" stroke="#7A2357" stroke-width="30"/><use href="#plum-line" transform="translate(9 3)" stroke="#903167" stroke-width="30"/><use href="#plum-line" transform="translate(18 5)" stroke="#A73E77" stroke-width="30"/><use href="#plum-line" transform="translate(27 8)" stroke="#BA5289" stroke-width="30"/><use href="#plum-line" transform="translate(36 11)" stroke="#CA6C9C" stroke-width="30"/><use href="#plum-line" transform="translate(45 14)" stroke="#DA86B0" stroke-width="30"/></g><use href="#plum-line" transform="translate(-22 -7)" stroke="#fff" stroke-width="3" opacity="0.22"/><use href="#plum-line" transform="translate(8 2)" stroke="#F6C3DB" stroke-width="4" opacity="0.55"/><use href="#plum-line" transform="translate(28 8)" stroke="#fff" stroke-width="2.5" opacity="0.65"/></g>
+        </svg>
+        <div class="split__text">
+          <h2 class="title-caps title-caps--italic" id="shades-h">Любой цвет. Никакой желтизны.</h2>
+          <p class="big-lead">Медь, вишня, холодный блонд или свой шоколад. Подберём оттенок под кожу и под то, сколько времени вы готовы тратить на волосы утром.</p>
+          <a class="btn btn--sm" href="#booking" data-book="hair" data-book-service="Окрашивание в один тон">Подобрать оттенок</a>
+        </div>
+      </div>
+
+      <div class="wrap">
+        <p class="title-i title-i--ghost" aria-hidden="true">Оттенки</p>
+        <ul class="rail rail--boxes">
+          <li class="item">
+            <svg class="item__art" viewBox="0 0 200 240" aria-hidden="true">
+              <g stroke="#0E0E0E" stroke-width="3" stroke-linejoin="round">
+                <path d="M40 24l18-14h120l-18 14z" fill="#EDEAE6"/>
+                <path d="M160 24l18-14v200l-18 14z" fill="#DCD7D1"/>
+                <rect x="40" y="24" width="120" height="200" fill="#fff"/>
+                <rect x="40" y="24" width="120" height="78" fill="#C2552B"/>
+              </g>
+              <path d="M60 40c30 20 10 40 40 58M90 34c24 24 6 44 34 64M120 38c20 18 8 40 30 58" fill="none" stroke="#F0A070" stroke-width="5" stroke-linecap="round"/>
+              <text x="100" y="134" text-anchor="middle" class="art-logo">D’LUX</text>
+              <text x="100" y="176" text-anchor="middle" class="art-word" fill="#C2552B">МЕДЬ</text>
+            </svg>
+            <span class="badge badge--peach">Хит</span>
+            <h3>Медь</h3>
+            <p>Окрашивание в один тон, держится 6–8 недель</p>
+            <p class="item__price">от 350 руб.</p>
+            <a class="btn btn--sm" href="#booking" data-book="hair" data-book-service="Окрашивание в один тон">Хочу этот цвет</a>
+          </li>
+          <li class="item">
+            <svg class="item__art" viewBox="0 0 200 240" aria-hidden="true">
+              <g stroke="#0E0E0E" stroke-width="3" stroke-linejoin="round">
+                <path d="M40 24l18-14h120l-18 14z" fill="#EDEAE6"/>
+                <path d="M160 24l18-14v200l-18 14z" fill="#DCD7D1"/>
+                <rect x="40" y="24" width="120" height="200" fill="#fff"/>
+                <rect x="40" y="24" width="120" height="78" fill="#8E1F3E"/>
+              </g>
+              <path d="M60 40c30 20 10 40 40 58M90 34c24 24 6 44 34 64M120 38c20 18 8 40 30 58" fill="none" stroke="#D1557A" stroke-width="5" stroke-linecap="round"/>
+              <text x="100" y="134" text-anchor="middle" class="art-logo">D’LUX</text>
+              <text x="100" y="176" text-anchor="middle" class="art-word" fill="#8E1F3E">ВИШНЯ</text>
+            </svg>
+            <span class="badge badge--lime">Новинка</span>
+            <h3>Вишня</h3>
+            <p>Глубокий красный с холодным отливом</p>
+            <p class="item__price">от 350 руб.</p>
+            <a class="btn btn--sm" href="#booking" data-book="hair" data-book-service="Окрашивание в один тон">Хочу этот цвет</a>
+          </li>
+          <li class="item">
+            <svg class="item__art" viewBox="0 0 200 240" aria-hidden="true">
+              <g stroke="#0E0E0E" stroke-width="3" stroke-linejoin="round">
+                <path d="M40 24l18-14h120l-18 14z" fill="#EDEAE6"/>
+                <path d="M160 24l18-14v200l-18 14z" fill="#DCD7D1"/>
+                <rect x="40" y="24" width="120" height="200" fill="#fff"/>
+                <rect x="40" y="24" width="120" height="78" fill="#B8B4AE"/>
+              </g>
+              <path d="M60 40c30 20 10 40 40 58M90 34c24 24 6 44 34 64M120 38c20 18 8 40 30 58" fill="none" stroke="#E4E1DC" stroke-width="5" stroke-linecap="round"/>
+              <text x="100" y="134" text-anchor="middle" class="art-logo">D’LUX</text>
+              <text x="100" y="176" text-anchor="middle" class="art-word" fill="#6E6A64">ПЕПЕЛ</text>
+            </svg>
+            <h3>Пепельный блонд</h3>
+            <p>Мелирование или балаяж, потом тонирование</p>
+            <p class="item__price">от 700 руб.</p>
+            <a class="btn btn--sm" href="#booking" data-book="hair" data-book-service="Мелирование, балаяж">Хочу этот цвет</a>
+          </li>
+          <li class="item">
+            <svg class="item__art" viewBox="0 0 200 240" aria-hidden="true">
+              <g stroke="#0E0E0E" stroke-width="3" stroke-linejoin="round">
+                <path d="M40 24l18-14h120l-18 14z" fill="#EDEAE6"/>
+                <path d="M160 24l18-14v200l-18 14z" fill="#DCD7D1"/>
+                <rect x="40" y="24" width="120" height="200" fill="#fff"/>
+                <rect x="40" y="24" width="120" height="78" fill="#4A2A22"/>
+              </g>
+              <path d="M60 40c30 20 10 40 40 58M90 34c24 24 6 44 34 64M120 38c20 18 8 40 30 58" fill="none" stroke="#8A5A48" stroke-width="5" stroke-linecap="round"/>
+              <text x="100" y="134" text-anchor="middle" class="art-logo">D’LUX</text>
+              <text x="100" y="176" text-anchor="middle" class="art-word art-word--sm" fill="#4A2A22">ШОКОЛАД</text>
+            </svg>
+            <h3>Шоколад</h3>
+            <p>Выход из блонда в свой цвет без резкой полосы</p>
+            <p class="item__price">от 250 руб.</p>
+            <a class="btn btn--sm" href="#booking" data-book="hair" data-book-service="Тонирование">Хочу этот цвет</a>
+          </li>
+        </ul>
+        <p class="sample sample--center">Оттенки, техники и цены — примеры.</p>
+      </div>
+    </section>
+
+    <!-- ===== прайс ===== -->
+    <section class="light light--prices" id="prices" data-theme="light" aria-labelledby="prices-h">
+      <div class="wrap prices">
+        <div class="prices__head">
+          <h2 class="title-i" id="prices-h">Прайс</h2>
+          <p>В рублях ПМР. «От» — за короткие волосы и базовые материалы, точную цену назовёт администратор.</p>
+          <p class="sample">Все цены и время — примеры для макета.</p>
+          <div class="tabs" role="tablist" aria-label="Направления" data-tabs hidden>
+            <button role="tab" id="tab-hair" aria-controls="p-hair" aria-selected="true">Волосы</button>
+            <button role="tab" id="tab-nails" aria-controls="p-nails" aria-selected="false" tabindex="-1">Ногти</button>
+            <button role="tab" id="tab-podo" aria-controls="p-podo" aria-selected="false" tabindex="-1">Подолог</button>
+            <button role="tab" id="tab-cosmo" aria-controls="p-cosmo" aria-selected="false" tabindex="-1">Косметолог</button>
+          </div>
+        </div>
+        <div class="toc">
+          <div class="toc__panel" id="p-hair" role="tabpanel" aria-labelledby="tab-hair" data-dir="hair">
+            <h3>Волосы</h3>
+            <ul>
+              <li><span class="toc__name">Женская стрижка</span><b>от 180</b><small>45 мин</small></li>
+              <li><span class="toc__name">Мужская стрижка</span><b>от 100</b><small>30 мин</small></li>
+              <li><span class="toc__name">Детская стрижка</span><b>от 80</b><small>30 мин</small></li>
+              <li><span class="toc__name">Укладка</span><b>от 120</b><small>40 мин</small></li>
+              <li><span class="toc__name">Окрашивание в один тон</span><b>от 350</b><small>2 ч</small></li>
+              <li><span class="toc__name">Мелирование, балаяж</span><b>от 700</b><small>3–4 ч</small></li>
+              <li><span class="toc__name">Тонирование</span><b>от 250</b><small>1 ч</small></li>
+              <li><span class="toc__name">Уход и восстановление</span><b>от 250</b><small>1 ч</small></li>
+              <li><span class="toc__name">Вечерняя причёска</span><b>от 300</b><small>1 ч</small></li>
+            </ul>
+          </div>
+          <div class="toc__panel" id="p-nails" role="tabpanel" aria-labelledby="tab-nails" data-dir="nails">
+            <h3>Ногти</h3>
+            <ul>
+              <li><span class="toc__name">Маникюр</span><b>от 100</b><small>40 мин</small></li>
+              <li><span class="toc__name">Маникюр с гель-лаком</span><b>от 220</b><small>1,5 ч</small></li>
+              <li><span class="toc__name">Педикюр</span><b>от 200</b><small>1 ч</small></li>
+              <li><span class="toc__name">Педикюр с покрытием</span><b>от 280</b><small>1,5 ч</small></li>
+            </ul>
+          </div>
+          <div class="toc__panel" id="p-podo" role="tabpanel" aria-labelledby="tab-podo" data-dir="podo">
+            <h3>Подолог</h3>
+            <ul>
+              <li><span class="toc__name">Консультация</span><b>от 150</b><small>30 мин</small></li>
+              <li><span class="toc__name">Вросший ноготь</span><b>от 250</b><small>1 ч</small></li>
+              <li><span class="toc__name">Медицинская обработка стоп</span><b>от 250</b><small>1 ч</small></li>
+            </ul>
+          </div>
+          <div class="toc__panel" id="p-cosmo" role="tabpanel" aria-labelledby="tab-cosmo" data-dir="cosmo">
+            <h3>Косметолог</h3>
+            <ul>
+              <li><span class="toc__name">Чистка лица</span><b>от 300</b><small>1,5 ч</small></li>
+              <li><span class="toc__name">Пилинг</span><b>от 250</b><small>45 мин</small></li>
+              <li><span class="toc__name">Уход по типу кожи</span><b>от 300</b><small>1 ч</small></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== мастера ===== -->
+    <section class="team" id="team" data-theme="lilac" aria-labelledby="team-h">
+      <div class="wrap">
+        <h2 class="title-i" id="team-h">Мастера</h2>
+        <p class="sample sample--center">Имена и описания — примеры.</p>
+        <ul class="masters">
+          <li class="master" data-master="Ирина" data-dir="hair">
+            <svg class="master__pic" viewBox="-2 4 60 60" aria-hidden="true"><rect x="-2" y="4" width="60" height="60" fill="#F9B8A0"/><path d="M16 28c0-12 5-18 12-18s12 6 12 18c0 8 4 12 1 18s3 9-1 14H16c-4-5 2-8-1-14s1-10 1-18z" fill="#B9542F"/><path d="M8 64c2-12 10-17 20-17s18 5 20 17z" fill="#0E0E0E"/><rect x="24" y="37" width="8" height="11" fill="#E4B597"/><ellipse cx="28" cy="28" rx="10" ry="12.5" fill="#F3D2BC"/><path d="M17 27c0-10 5-15 11-15s11 5 11 15c-4-6-10-8-15-6-3 1-5 3-7 6z" fill="#B9542F"/></svg>
+            <span class="badge badge--lime">Колорист</span>
+            <h3>Ирина</h3>
+            <p>Балаяж, шатуш, выход из чёрного. К ней — сменить цвет и сохранить длину.</p>
+          </li>
+          <li class="master" data-master="Алёна" data-dir="hair">
+            <svg class="master__pic" viewBox="-2 4 60 60" aria-hidden="true"><rect x="-2" y="4" width="60" height="60" fill="#E3CCFB"/><path d="M15 30c0-13 6-19 13-19s13 6 13 19v10H15z" fill="#3B2724"/><path d="M8 64c2-12 10-17 20-17s18 5 20 17z" fill="#0E0E0E"/><rect x="24" y="37" width="8" height="11" fill="#E4B597"/><ellipse cx="28" cy="28" rx="10" ry="12.5" fill="#F3D2BC"/><path d="M17 25c1-9 6-13 11-13s10 4 11 13z" fill="#3B2724"/></svg>
+            <span class="badge badge--peach">Стрижки</span>
+            <h3>Алёна</h3>
+            <p>Женские и мужские стрижки, вечерние причёски. Форма, которая лежит сама.</p>
+          </li>
+          <li class="master" data-master="Марина" data-dir="nails">
+            <svg class="master__pic" viewBox="-2 4 60 60" aria-hidden="true"><rect x="-2" y="4" width="60" height="60" fill="#C6F25A"/><circle cx="28" cy="10" r="6.5" fill="#C68646"/><path d="M8 64c2-12 10-17 20-17s18 5 20 17z" fill="#0E0E0E"/><rect x="24" y="37" width="8" height="11" fill="#E4B597"/><ellipse cx="28" cy="28" rx="10" ry="12.5" fill="#F3D2BC"/><path d="M18 27c0-10 4-15 10-15s10 5 10 15c-3-5-7-7-10-7s-7 2-10 7z" fill="#C68646"/></svg>
+            <span class="badge badge--peach">Ногти</span>
+            <h3>Марина</h3>
+            <p>Аппаратный маникюр, гель-лак, педикюр. Покрытие держится три недели.</p>
+          </li>
+          <li class="master" data-master="Ольга" data-dir="podo cosmo">
+            <svg class="master__pic" viewBox="-2 4 60 60" aria-hidden="true"><rect x="-2" y="4" width="60" height="60" fill="#F6B3C9"/><path d="M16 28c0-12 5-18 12-18s12 6 12 18v19H16z" fill="#241A19"/><path d="M8 64c2-12 10-17 20-17s18 5 20 17z" fill="#0E0E0E"/><rect x="24" y="37" width="8" height="11" fill="#E4B597"/><ellipse cx="28" cy="28" rx="10" ry="12.5" fill="#F3D2BC"/><path d="M17 28c0-11 5-16 11-16s11 5 11 16c-3-7-9-11-15-9-3 2-5 5-7 9z" fill="#241A19"/></svg>
+            <span class="badge badge--lime">Подолог</span>
+            <h3>Ольга</h3>
+            <p>Подолог и косметолог: вросший ноготь, мозоли, уход за стопой, чистка лица.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== запись ===== -->
+    <section class="dark" id="booking" data-theme="dark" aria-labelledby="booking-h">
+      <div class="wrap">
+        <div class="dark__head">
+          <h2 class="title-caps title-caps--italic" id="booking-h">Записаться</h2>
+          <p>Выберите услугу и время — заявка уйдёт администратору в WhatsApp или Telegram, он перезвонит и подтвердит. Оплата в салоне.</p>
+        </div>
+        <div class="booking">
+          <form class="book-form" id="book-form" novalidate>
+            <fieldset class="field-set">
+              <legend>Направление</legend>
+              <div class="chips">
+                <label><input type="radio" name="dir" value="hair" checked><span>Волосы</span></label>
+                <label><input type="radio" name="dir" value="nails"><span>Ногти</span></label>
+                <label><input type="radio" name="dir" value="podo"><span>Подолог</span></label>
+                <label><input type="radio" name="dir" value="cosmo"><span>Косметолог</span></label>
+              </div>
+            </fieldset>
+            <div class="field-row">
+              <div class="field-set">
+                <label class="label" for="f-service">Услуга</label>
+                <select id="f-service" name="service" class="input"></select>
+              </div>
+              <div class="field-set">
+                <label class="label" for="f-master">Мастер</label>
+                <select id="f-master" name="master" class="input"></select>
+              </div>
+            </div>
+            <fieldset class="field-set">
+              <legend>День</legend>
+              <div class="chips chips--scroll" data-days></div>
+            </fieldset>
+            <fieldset class="field-set">
+              <legend>Время <span class="sample">(свободные окна — пример)</span></legend>
+              <div class="chips" data-times></div>
+              <p class="field__err" id="err-time" data-err="time" hidden>Выберите время.</p>
+            </fieldset>
+            <div class="field-row">
+              <div class="field-set">
+                <label class="label" for="f-name">Ваше имя</label>
+                <input id="f-name" name="name" class="input" autocomplete="given-name" required>
+                <p class="field__err" id="err-name" data-err="name" hidden>Как к вам обращаться?</p>
+              </div>
+              <div class="field-set">
+                <label class="label" for="f-phone">Телефон</label>
+                <input id="f-phone" name="phone" class="input" type="tel" inputmode="tel" autocomplete="tel" placeholder="0 777 00000" required>
+                <p class="field__err" id="err-phone" data-err="phone" hidden>Нужен номер, чтобы администратор перезвонил.</p>
+              </div>
+            </div>
+          </form>
+
+          <aside class="card-wrap" aria-labelledby="card-h">
+            <div class="ticket" data-ticket>
+              <div class="ticket__head">
+                <span class="ticket__logo" aria-hidden="true">D’LUX</span>
+                <h3 id="card-h">Карточка записи</h3>
+              </div>
+              <dl class="ticket__rows" aria-live="polite">
+                <div><dt>Услуга</dt><dd data-out="service">—</dd></div>
+                <div><dt>Мастер</dt><dd data-out="master">—</dd></div>
+                <div><dt>День</dt><dd data-out="day">—</dd></div>
+                <div><dt>Время</dt><dd data-out="time" class="is-empty">не выбрано</dd></div>
+                <div><dt>Имя</dt><dd data-out="name" class="is-empty">не указано</dd></div>
+              </dl>
+              <p class="ticket__ready" data-ready hidden>Всё указано — можно отправлять</p>
+            </div>
+            <div class="send">
+              <button class="btn btn--lime" type="button" data-send="whatsapp">Отправить в WhatsApp</button>
+              <button class="btn btn--outline" type="button" data-send="telegram">В Telegram</button>
+              <a class="send__call" href="tel:+37377729092">или позвоните: 0 (777) 29-092</a>
+            </div>
+            <!-- ДЕМО: заявка никуда не уходит, показываем текст сообщения -->
+            <div class="demo-note" data-demo-note hidden role="status">
+              <p><b>Это демо — сообщение не отправлено.</b> На рабочем сайте откроется <span data-demo-app>WhatsApp</span> с готовым текстом:</p>
+              <pre data-demo-text></pre>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== сертификат ===== -->
+    <section class="gift" id="gift" data-theme="light" aria-labelledby="gift-h">
+      <div class="wrap gift__grid">
+        <svg class="gift__art" viewBox="0 0 220 220" aria-hidden="true">
+          <g transform="rotate(-6 110 110)" stroke="#0E0E0E" stroke-width="3" stroke-linejoin="round">
+            <rect x="28" y="60" width="164" height="108" fill="#fff"/>
+            <path d="M28 168l64-56m100 56-64-56" fill="none" stroke-width="2"/>
+            <path d="M28 60l82 62 82-62" fill="#fff"/>
+            <path d="M150 52c18-14 40-8 46 8" fill="none" stroke="#B884F2" stroke-width="10" stroke-linecap="round"/>
+            <circle cx="156" cy="140" r="20" fill="#C6F25A"/>
+          </g>
+          <g transform="rotate(-6 110 110)">
+            <text x="44" y="158" class="art-logo">D’LUX</text>
+            <text x="156" y="146" text-anchor="middle" class="art-tiny">ПОДАРОК</text>
+          </g>
+        </svg>
+        <div class="gift__text">
+          <h2 class="title-caps title-caps--italic" id="gift-h">Подарочный сертификат</h2>
+          <p>Стрижка, окрашивание, маникюр или уход для лица — человек выберет сам. Сертификат лежит в конверте D’LUX.</p>
+          <ul class="denoms" aria-label="Номиналы">
+            <li>300 руб.</li><li>500 руб.</li><li>1000 руб.</li><li>Любая сумма</li>
+          </ul>
+          <p>Забрать в салоне или договориться по телефону — онлайн-оплаты нет.</p>
+          <p class="sample">Номиналы и условия — пример, уточним у салона.</p>
+          <a class="btn" href="tel:+37353323092">Заказать по телефону</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== как найти ===== -->
+    <section class="light" id="visit" data-theme="light" aria-labelledby="visit-h">
+      <div class="wrap visit">
+        <div class="visit__info">
+          <h2 class="title-i" id="visit-h">Как нас найти</h2>
+          <dl class="contacts">
+            <div><dt>Адрес</dt><dd>Тирасполь, ул. К. Либкнехта, 395/1</dd></div>
+            <div><dt>Часы</dt><dd>9:00–20:00, без выходных<br><span class="status status--dark" data-status><i></i><span data-status-text>сейчас открыто</span></span></dd></div>
+            <div><dt>Телефоны</dt><dd><a href="tel:+37353323092">0 (533) 2-30-92</a><br><a href="tel:+37377729092">0 (777) 29-092</a></dd></div>
+            <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/d.luxsalon/" target="_blank" rel="noopener">@d.luxsalon</a></dd></div>
+          </dl>
+          <div class="actions">
+            <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=%D0%A2%D0%B8%D1%80%D0%B0%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%2C%20%D1%83%D0%BB.%20%D0%9A%D0%B0%D1%80%D0%BB%D0%B0%20%D0%9B%D0%B8%D0%B1%D0%BA%D0%BD%D0%B5%D1%85%D1%82%D0%B0%20395%2F1">Google Карты</a>
+            <a class="btn btn--outline-dark" target="_blank" rel="noopener" href="https://yandex.ru/maps/?text=%D0%A2%D0%B8%D1%80%D0%B0%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%2C%20%D1%83%D0%BB.%20%D0%9A%D0%B0%D1%80%D0%BB%D0%B0%20%D0%9B%D0%B8%D0%B1%D0%BA%D0%BD%D0%B5%D1%85%D1%82%D0%B0%20395%2F1">Яндекс Карты</a>
+          </div>
+        </div>
+        <div class="map">
+          <iframe title="Карта: салон D’LUX, Тирасполь, ул. К. Либкнехта, 395/1"
+            src="https://maps.google.com/maps?q=%D0%A2%D0%B8%D1%80%D0%B0%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%2C%20%D1%83%D0%BB.%20%D0%9A%D0%B0%D1%80%D0%BB%D0%B0%20%D0%9B%D0%B8%D0%B1%D0%BA%D0%BD%D0%B5%D1%85%D1%82%D0%B0%20395%2F1&amp;z=16&amp;output=embed"
+            loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+      <div class="wrap closing">
+        <p class="eyebrow">Проще всего — позвонить:<br>администратор подберёт мастера и время</p>
+        <div class="closing__phones">
+          <a href="tel:+37377729092">0 (777) 29-092</a>
+          <a href="tel:+37353323092">0 (533) 2-30-92</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" data-theme="dark">
+    <div class="wrap">
+      <p class="footer__logo" aria-hidden="true">D’LUX</p>
+      <div class="footer__in">
+        <p>Салон красоты. Тирасполь, ул. К. Либкнехта, 395/1.<br>Каждый день с 9:00 до 20:00.<br><a href="tel:+37353323092">0 (533) 2-30-92</a> · <a href="tel:+37377729092">0 (777) 29-092</a></p>
+        <!-- ДЕМО: убрать после согласования -->
+        <p class="footer__demo"><b>Концепт сайта — демо.</b> Неофициальный макет для презентации владельцу салона. Настоящие данные: адрес, телефоны, часы работы и Instagram (по открытым источникам). Акции, цены, мастера, работы, условия сертификата и тексты — примеры; фотографии салона не использовались.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- нижняя панель на телефоне -->
+  <nav class="dock" aria-label="Быстрые действия">
+    <a class="dock__main" href="#booking">Записаться</a>
+    <a href="tel:+37377729092">Позвонить</a>
+    <a href="#gift">Сертификат</a>
+  </nav>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

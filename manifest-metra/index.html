@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manifest Metra — барбершоп в Тирасполе, ул. Юности, 62 (концепт сайта)</title>
+<meta name="description" content="Новый барбершоп Manifest Metra в Тирасполе: ул. Юности, 62, ежедневно 9:00–20:00, запись по телефону +373 775 00678. Концепт сайта — демо.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tenor+Sans&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">К содержанию</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="mono" viewBox="0 0 120 120">
+    <path d="M38 34 L44 14 L53 26 L60 8 L67 26 L76 14 L82 34 Z" fill="currentColor"/>
+    <path d="M24 96 V46 L42 76 L60 46 V96 M60 96 V46 L78 76 L96 46 V96" fill="none" stroke="currentColor" stroke-width="5.5" stroke-linecap="square"/>
+    <path d="M18 104 H102" stroke="currentColor" stroke-width="2.5"/>
+  </symbol>
+</svg>
+
+<!-- Полоса-объявление (как лаймовая полоса Ressence) -->
+<p class="bar">Открылись 21 сентября · первый визит −15&nbsp;% <span>(пример акции)</span></p>
+
+<main id="main">
+
+  <!-- Первый экран: живой барбер-столб по центру, логотип и меню лежат над ним -->
+  <section class="hero" aria-labelledby="hero-title">
+    <!-- Настоящий барбер-столб ночью: видео-пример с Pexels (бесплатная лицензия) -->
+    <div class="scene" aria-hidden="true">
+      <div class="scene__amb"></div>
+      <div class="scene__film">
+        <video class="scene__video" id="poleVideo" autoplay muted loop playsinline preload="auto" poster="img/pole-poster.jpg">
+          <source src="video/pole-720.mp4" type="video/mp4" media="(max-width: 700px)">
+          <source src="video/pole-1080.mp4" type="video/mp4">
+        </video>
+        <i class="scene__hide"></i>
+      </div>
+    </div>
+    <span class="band__note hero__note">видео — пример</span>
+
+    <header class="hero__top">
+      <a class="brand" href="#main" aria-label="Manifest Metra — в начало">
+        <svg class="brand__mono" aria-hidden="true"><use href="#mono"/></svg>
+        <span>Manifest Metra</span>
+      </a>
+      <nav class="menu" aria-label="Разделы">
+        <a href="#now">Акции</a>
+        <a href="#price">Цены</a>
+        <a href="#team">Мастера</a>
+        <a href="#find">Как найти</a>
+      </nav>
+      <a class="corner" href="tel:+37377500678">+373 775 00678</a>
+    </header>
+
+    <div class="hero__title">
+      <h1 id="hero-title">Барбершоп на&nbsp;Юности,&nbsp;62</h1>
+      <p class="hero__sub">Стиль. Характер. Точность.</p>
+      <p class="hero__line"><span class="status" id="status"><i aria-hidden="true"></i><span>Ежедневно 9:00–20:00</span></span><span class="hero__dot" aria-hidden="true">·</span>мужские и детские стрижки, бритьё, укладка</p>
+      <div class="hero__btns">
+        <a class="pill pill--red" href="tel:+37377500678">Записаться</a>
+        <a class="pill" href="https://t.me/manifestmertra" target="_blank" rel="noopener">Telegram</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Афиши: полка в ряд, как Our collection у Ressence -->
+  <section class="collection" id="now" aria-labelledby="now-title">
+    <div class="wrap collection__head">
+      <h2 id="now-title" class="caps">Сейчас в барбершопе</h2>
+      <p class="note">Акции и тексты — пример, фото — пример (Unsplash).</p>
+      <div class="arrows">
+        <button class="arrow" type="button" data-for="shelf" data-dir="-1" aria-label="Предыдущие акции"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <button class="arrow" type="button" data-for="shelf" data-dir="1" aria-label="Следующие акции"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+      </div>
+    </div>
+    <ul class="shelf" id="shelf" tabindex="0" aria-label="Акции, листаются вбок">
+      <li class="item poster">
+        <div class="item__pic"><img src="img/interior.jpg" alt="Зал барбершопа с креслами — фото-пример"><span class="item__tag">Открытие</span>
+          <div class="poster__cap"><h3>−20&nbsp;%</h3><p>Осень открытия: любая услуга до&nbsp;30&nbsp;ноября</p></div></div>
+      </li>
+      <li class="item poster">
+        <div class="item__pic"><img src="img/first-visit.jpg" alt="Мастер делает короткую стрижку — фото-пример"><span class="item__tag">Первый визит</span>
+          <div class="poster__cap"><h3>−15&nbsp;%</h3><p>Первый раз у нас — скажите по&nbsp;телефону «я впервые»</p></div></div>
+      </li>
+      <li class="item poster">
+        <div class="item__pic"><img src="img/master-week.jpg" alt="Барбер с ножницами — фото-пример"><span class="item__tag">Мастер недели</span>
+          <div class="poster__cap"><h3>Николай</h3><p>Фейды и контур бороды. Свободно в&nbsp;четверг</p></div></div>
+      </li>
+      <li class="item poster">
+        <div class="item__pic"><img src="img/chair.jpg" alt="Барберское кресло — фото-пример"><span class="item__tag">Подарок</span>
+          <div class="poster__cap"><h3>Сертификат</h3><p>На стрижку или сумму. Оплата на&nbsp;месте</p></div></div>
+      </li>
+    </ul>
+  </section>
+
+  <!-- Разворот «текст слева — большое фото справа» (как RW-04 у Ressence) -->
+  <section class="split" aria-labelledby="fade-title">
+    <div class="split__text">
+      <h2 id="fade-title" class="caps">Фейд до нуля</h2>
+      <p>Переход от кожи до нужной длины без ступенек. Мастер сначала спрашивает, сколько миллиметров оставить, и только потом берёт машинку.</p>
+      <a class="pill pill--dark" href="#price">Цены</a>
+    </div>
+    <figure class="split__pic"><img src="img/fade.jpg" alt="Фейд машинкой на висках — фото-пример"><figcaption>фото — пример</figcaption></figure>
+  </section>
+
+  <!-- Фото во всю ширину с подписью по центру (как TYPE 11) -->
+  <section class="band" aria-labelledby="combo-title">
+    <img src="img/towel.jpg" alt="Бритьё с горячим полотенцем — фото-пример">
+    <div class="band__text">
+      <h2 id="combo-title">Стрижка + борода</h2>
+      <p>Одно время, одно кресло, горячее полотенце</p>
+      <a class="pill" href="tel:+37377500678">Записаться</a>
+    </div>
+    <span class="band__note">фото — пример</span>
+  </section>
+
+  <!-- Прайс: разворот наоборот — фото слева, список справа -->
+  <section class="split split--rev" id="price" aria-labelledby="price-title">
+    <div class="split__text">
+      <h2 id="price-title" class="caps">Цены</h2>
+      <p class="note">Рубли ПМР, пример по рынку Тирасполя. У каждого мастера свой прайс — уточняйте при записи.</p>
+      <dl class="prices">
+        <div><dt>Стрижка машинкой</dt><dd>от 100</dd></div>
+        <div><dt>Мужская стрижка</dt><dd>от 180</dd></div>
+        <div><dt>Фейд</dt><dd>от 200</dd></div>
+        <div><dt>Борода</dt><dd>от 150</dd></div>
+        <div><dt>Стрижка + борода</dt><dd>от 300</dd></div>
+        <div><dt>Бритьё головы</dt><dd>от 150</dd></div>
+        <div><dt>Детская стрижка</dt><dd>от 120</dd></div>
+      </dl>
+      <p class="note">Оплата на месте. Онлайн-оплаты нет.</p>
+    </div>
+    <figure class="split__pic"><img src="img/beard-bw.jpg" alt="Мастер подравнивает бороду ножницами — фото-пример"><figcaption>фото — пример</figcaption></figure>
+  </section>
+
+  <!-- Мастера: тёмная полка, как коллекция часов -->
+  <section class="team" id="team" aria-labelledby="team-title">
+    <div class="wrap collection__head">
+      <h2 id="team-title" class="caps">Мастера</h2>
+      <p class="note">Имена — из Instagram барбершопа. Фото и описания — пример.</p>
+      <div class="arrows">
+        <button class="arrow" type="button" data-for="teamShelf" data-dir="-1" aria-label="Предыдущие мастера"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <button class="arrow" type="button" data-for="teamShelf" data-dir="1" aria-label="Следующие мастера"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+      </div>
+    </div>
+    <ul class="shelf shelf--team" id="teamShelf" tabindex="0" aria-label="Мастера, листаются вбок">
+      <li class="item"><div class="item__pic"><img src="img/m1.jpg" alt="Барбер за работой — фото-пример"></div><h3>Николай</h3><p>фейды, контур бороды</p><a class="item__call" href="tel:+37377500678">Записаться к Николаю</a></li>
+      <li class="item"><div class="item__pic"><img src="img/m2.jpg" alt="Барбер делает укладку — фото-пример"></div><h3>Толик</h3><p>классика, укладка</p><a class="item__call" href="tel:+37377500678">Записаться к Толику</a></li>
+      <li class="item"><div class="item__pic"><img src="img/m3.jpg" alt="Барбер стрижёт клиента — фото-пример"></div><h3>Макс</h3><p>текстура, средняя длина</p><a class="item__call" href="tel:+37377500678">Записаться к Максу</a></li>
+      <li class="item"><div class="item__pic"><img src="img/m4.jpg" alt="Работа машинкой на затылке — фото-пример"></div><h3>Дима</h3><p>борода, бритьё</p><a class="item__call" href="tel:+37377500678">Записаться к Диме</a></li>
+      <li class="item"><div class="item__pic"><img src="img/m5.jpg" alt="Стрижка ножницами — фото-пример"></div><h3>Александр</h3><p>сложные переходы</p><a class="item__call" href="tel:+37377500678">Записаться к Александру</a></li>
+    </ul>
+  </section>
+
+  <!-- Разворот: детские стрижки (услуга из Instagram) -->
+  <section class="split" aria-labelledby="kids-title">
+    <div class="split__text">
+      <h2 id="kids-title" class="caps">Детские стрижки</h2>
+      <p>Стрижём не только взрослых. Приходите вдвоём — запишем отца и сына на одно время, друг за другом.</p>
+      <a class="pill pill--dark" href="tel:+37377500678">Записать ребёнка</a>
+    </div>
+    <figure class="split__pic"><img src="img/kids.jpg" alt="Мальчик в кресле барбера — фото-пример"><figcaption>фото — пример</figcaption></figure>
+  </section>
+
+  <!-- Отзывы на тёмном -->
+  <section class="voices" aria-labelledby="voices-title">
+    <div class="wrap">
+      <h2 id="voices-title" class="caps">Что говорят</h2>
+      <p class="note">Отзывы — пример.</p>
+      <div class="voices__row">
+        <figure><blockquote>«Сказал „три миллиметра на висках“ — получил ровно три.»</blockquote><figcaption>Игорь</figcaption></figure>
+        <figure><blockquote>«Записался утром в Telegram, в обед уже сидел в кресле.»</blockquote><figcaption>Максим</figcaption></figure>
+        <figure><blockquote>«Сына постригли быстрее, чем он успел заскучать.»</blockquote><figcaption>Олег</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Как найти (как Find a store) -->
+  <section class="band band--find" id="find" aria-labelledby="find-title">
+    <img src="img/hall.jpg" alt="Зал барбершопа с подвесными лампами — фото-пример">
+    <div class="band__text">
+      <h2 id="find-title">Юности, 62</h2>
+      <p>Тирасполь · ежедневно 9:00–20:00 · <a href="tel:+37377500678">+373 775 00678</a></p>
+      <div class="hero__btns">
+        <a class="pill pill--red" href="https://www.google.com/maps/search/?api=1&amp;query=%D0%A2%D0%B8%D1%80%D0%B0%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%2C%20%D1%83%D0%BB.%20%D0%AE%D0%BD%D0%BE%D1%81%D1%82%D0%B8%2C%2062" target="_blank" rel="noopener">Маршрут</a>
+        <a class="pill" href="https://wa.me/37377500678" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="pill" href="https://www.instagram.com/manifest.metra.barbershop/" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+    <span class="band__note">фото — пример</span>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <div class="foot__brand">
+      <svg aria-hidden="true"><use href="#mono"/></svg>
+      <p>Manifest Metra<br><span>Стиль. Характер. Точность.</span></p>
+    </div>
+    <div>
+      <h2 class="caps">Адрес</h2>
+      <p>Тирасполь, ул. Юности, 62<br>Ежедневно 9:00–20:00</p>
+    </div>
+    <div>
+      <h2 class="caps">Запись</h2>
+      <p><a href="tel:+37377500678">+373 775 00678</a><br><a href="https://t.me/manifestmertra" target="_blank" rel="noopener">Telegram</a> · <a href="https://wa.me/37377500678" target="_blank" rel="noopener">WhatsApp</a></p>
+    </div>
+    <div>
+      <h2 class="caps">Instagram</h2>
+      <p><a href="https://www.instagram.com/manifest.metra.barbershop/" target="_blank" rel="noopener">@manifest.metra.barbershop</a><br>ИП Продан И.С.</p>
+    </div>
+    <p class="foot__demo">Концепт сайта — демо. Не официальный сайт барбершопа: акции, цены, описания мастеров, отзывы и фотографии (Unsplash) — примеры. Логотип нарисован по мотивам.</p>
+  </div>
+</footer>
+
+<nav class="dock" aria-label="Быстрая запись">
+  <a href="tel:+37377500678" class="dock__call">Позвонить</a>
+  <a href="https://t.me/manifestmertra" target="_blank" rel="noopener">Telegram</a>
+</nav>
+
+<script src="js/main.js"></script>
+</body>
+</html>
